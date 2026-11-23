@@ -2151,5 +2151,43 @@
         "timestamp": "2026-11-16T01:51:26.663300"
       }
     ]
+  },
+  {
+    "run_date": "2026-11-23T02:27:32.495992",
+    "calls_total": 4,
+    "calls_success": 4,
+    "calls_fallback": 0,
+    "fallback_rate": "0%",
+    "run_complete": true,
+    "details": [
+      {
+        "label": "Blog template",
+        "result": "success",
+        "attempts": 1,
+        "errors": [],
+        "timestamp": "2026-11-23T02:30:13.030052"
+      },
+      {
+        "label": "IG carousel",
+        "result": "success",
+        "attempts": 1,
+        "errors": [],
+        "timestamp": "2026-11-23T02:30:35.793328"
+      },
+      {
+        "label": "Reel script",
+        "result": "success",
+        "attempts": 1,
+        "errors": [],
+        "timestamp": "2026-11-23T02:30:58.331961"
+      },
+      {
+        "label": "Gap analysis",
+        "result": "success",
+        "attempts": 1,
+        "errors": [],
+        "timestamp": "2026-11-23T02:31:20.770902"
+      }
+    ]
   }
 ]

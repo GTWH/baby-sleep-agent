@@ -1,14 +1,14 @@
 {
   "meta": {
-    "run_date": "2026-11-16T01:47:40.870663",
-    "week_label": "Nov 16\u201322, 2026",
+    "run_date": "2026-11-23T02:27:32.495992",
+    "week_label": "Nov 23\u201329, 2026",
     "brand": "My Beloved Sleep",
     "brand_url": "https://www.mybelovedsleep.com",
     "version": "4.0-free",
     "stack": "Playwright + Serper.dev + Gemini 2.0 Flash + YouTube Data API"
   },
   "summary": {
-    "total_collected": 72,
+    "total_collected": 74,
     "viral_hits": 10,
     "active_sources": [
       "Blog",
@@ -24,14 +24,14 @@
       "instagram": 0,
       "tiktok": 0,
       "pinterest": 0,
-      "blog": 38,
+      "blog": 40,
       "trending": 19,
       "youtube": 15
     },
     "cost_this_run": "$0.00"
   },
   "reliability": {
-    "run_date": "2026-11-16T01:47:40.870663",
+    "run_date": "2026-11-23T02:27:32.495992",
     "calls_total": 4,
     "calls_success": 4,
     "calls_fallback": 0,
@@ -43,28 +43,28 @@
         "result": "success",
         "attempts": 1,
         "errors": [],
-        "timestamp": "2026-11-16T01:50:19.536946"
+        "timestamp": "2026-11-23T02:30:13.030052"
       },
       {
         "label": "IG carousel",
         "result": "success",
         "attempts": 1,
         "errors": [],
-        "timestamp": "2026-11-16T01:50:42.000324"
+        "timestamp": "2026-11-23T02:30:35.793328"
       },
       {
         "label": "Reel script",
         "result": "success",
         "attempts": 1,
         "errors": [],
-        "timestamp": "2026-11-16T01:51:04.275081"
+        "timestamp": "2026-11-23T02:30:58.331961"
       },
       {
         "label": "Gap analysis",
         "result": "success",
         "attempts": 1,
         "errors": [],
-        "timestamp": "2026-11-16T01:51:26.663300"
+        "timestamp": "2026-11-23T02:31:20.770902"
       }
     ]
   },
@@ -76,13 +76,13 @@
       "url": "https://www.youtube.com/watch?v=7gPhMRNmYHI",
       "author": "K. Tze \u2013 Friendly Gaming",
       "description": "Baby Mario needs to go potty in this Super Mario Odyssey short. He should be sleeping right now. Instead Baby Mario has to go to ...",
-      "views": 2779856,
-      "likes": 24726,
+      "views": 3233260,
+      "likes": 28067,
       "saves": 0,
-      "comments": 89,
+      "comments": 105,
       "published_at": "2026-10-24T12:00:12Z",
-      "engagement_summary": "2.8M views \u00b7 25K likes \u00b7 89 comments",
-      "viral_score": 1343264.28,
+      "engagement_summary": "3.2M views \u00b7 28K likes \u00b7 105 comments",
+      "viral_score": 1562106.72,
       "rank": 1
     },
     {
@@ -92,29 +92,29 @@
       "url": "https://www.youtube.com/watch?v=T7Vv8qVrJV0",
       "author": "The Healthy Habitat",
       "description": "",
-      "views": 2365313,
-      "likes": 61069,
+      "views": 2536761,
+      "likes": 64412,
       "saves": 0,
-      "comments": 1977,
+      "comments": 2051,
       "published_at": "2026-10-28T15:35:30Z",
-      "engagement_summary": "2.4M views \u00b7 61K likes \u00b7 2K comments",
-      "viral_score": 1158046.8,
+      "engagement_summary": "2.5M views \u00b7 64K likes \u00b7 2K comments",
+      "viral_score": 1241571.96,
       "rank": 2
     },
     {
       "source": "youtube",
-      "id": "qOA2W_tvK-w",
-      "title": "Tiny Shaolin Baby Takes His Training WAY Too Seriously! \ud83d\ude02\ud83e\udd4b",
-      "url": "https://www.youtube.com/watch?v=qOA2W_tvK-w",
-      "author": "Master & Mini",
-      "description": "This little Kung Fu student has the confidence of a true Shaolin master! One tiny warrior, one patient master, and a training ...",
-      "views": 1530536,
-      "likes": 6389,
+      "id": "JhZ9861cc1w",
+      "title": "Cry Babies Sleep Routine Jenna | Bedtime Routine Doll",
+      "url": "https://www.youtube.com/watch?v=JhZ9861cc1w",
+      "author": "Basic Fun UK",
+      "description": "Meet Cry Babies Sleep Routine Jenna, the interactive doll who helps little ones learn their own bedtime routine. Get Jenna ready ...",
+      "views": 2124953,
+      "likes": 7,
       "saves": 0,
-      "comments": 17,
-      "published_at": "2026-10-21T16:44:59Z",
-      "engagement_summary": "1.5M views \u00b7 6K likes \u00b7 17 comments",
-      "viral_score": 736963.44,
+      "comments": 0,
+      "published_at": "2026-11-03T13:53:01Z",
+      "engagement_summary": "2.1M views \u00b7 7 likes",
+      "viral_score": 1019979.96,
       "rank": 3
     },
     {
@@ -124,13 +124,13 @@
       "url": "https://www.youtube.com/watch?v=kakFgw55i-E",
       "author": "Aimaan Vlogs",
       "description": "Po Po | Aimaan Vlogs | Part 02 #youtubeshorts #funnyvideo #smile #trendingvideo #shortsfeed #shorts Like \u2764\ufe0f Comment ...",
-      "views": 1287410,
-      "likes": 5970,
+      "views": 1421213,
+      "likes": 6584,
       "saves": 0,
-      "comments": 78,
+      "comments": 83,
       "published_at": "2026-11-01T03:37:27Z",
-      "engagement_summary": "1.3M views \u00b7 6K likes \u00b7 78 comments",
-      "viral_score": 620134.08,
+      "engagement_summary": "1.4M views \u00b7 7K likes \u00b7 83 comments",
+      "viral_score": 684582.36,
       "rank": 4
     },
     {
@@ -140,46 +140,14 @@
       "url": "https://www.youtube.com/watch?v=fsS3dPNzMjY",
       "author": "Tara official ",
       "description": "",
-      "views": 1245595,
-      "likes": 21272,
+      "views": 1289984,
+      "likes": 21882,
       "saves": 0,
-      "comments": 595,
+      "comments": 611,
       "published_at": "2026-11-05T05:53:10Z",
-      "engagement_summary": "1.2M views \u00b7 21K likes \u00b7 595 comments",
-      "viral_score": 605757.72,
+      "engagement_summary": "1.3M views \u00b7 22K likes \u00b7 611 comments",
+      "viral_score": 627289.8,
       "rank": 5
-    },
-    {
-      "source": "youtube",
-      "id": "JhZ9861cc1w",
-      "title": "Cry Babies Sleep Routine Jenna | Bedtime Routine Doll",
-      "url": "https://www.youtube.com/watch?v=JhZ9861cc1w",
-      "author": "Basic Fun UK",
-      "description": "Meet Cry Babies Sleep Routine Jenna, the interactive doll who helps little ones learn their own bedtime routine. Get Jenna ready ...",
-      "views": 1057330,
-      "likes": 3,
-      "saves": 0,
-      "comments": 0,
-      "published_at": "2026-11-03T13:53:01Z",
-      "engagement_summary": "1.1M views \u00b7 3 likes",
-      "viral_score": 507519.48,
-      "rank": 6
-    },
-    {
-      "source": "youtube",
-      "id": "PILa7LvGhBU",
-      "title": "Newborn nights as a mom of 5, solo shift\ud83d\udc76\ud83c\udffc\ud83d\udca4",
-      "url": "https://www.youtube.com/watch?v=PILa7LvGhBU",
-      "author": "AnnaTwinsies",
-      "description": "",
-      "views": 625513,
-      "likes": 15792,
-      "saves": 0,
-      "comments": 214,
-      "published_at": "2026-10-24T15:00:44Z",
-      "engagement_summary": "626K views \u00b7 16K likes \u00b7 214 comments",
-      "viral_score": 306008.4,
-      "rank": 7
     },
     {
       "source": "youtube",
@@ -188,45 +156,77 @@
       "url": "https://www.youtube.com/watch?v=ekAjNwyKY28",
       "author": "Pinkush Godara",
       "description": "",
-      "views": 628217,
-      "likes": 8548,
+      "views": 869859,
+      "likes": 10814,
       "saves": 0,
-      "comments": 48,
+      "comments": 56,
       "published_at": "2026-11-04T10:30:25Z",
-      "engagement_summary": "628K views \u00b7 9K likes \u00b7 48 comments",
-      "viral_score": 304638.72,
+      "engagement_summary": "870K views \u00b7 11K likes \u00b7 56 comments",
+      "viral_score": 421445.52,
+      "rank": 6
+    },
+    {
+      "source": "youtube",
+      "id": "savZbfGa1NY",
+      "title": "Baby Mario Won&#39;t Stop Pooping \ud83d\udca9\ud83d\ude02 Super Mario Odyssey Story",
+      "url": "https://www.youtube.com/watch?v=savZbfGa1NY",
+      "author": "K. Tze \u2013 Friendly Gaming",
+      "description": "Baby Mario won't stop pooping in this Super Mario Odyssey story. Now he cries because he hates getting his diaper changed!",
+      "views": 719297,
+      "likes": 1765,
+      "saves": 0,
+      "comments": 188,
+      "published_at": "2026-11-21T13:53:08Z",
+      "engagement_summary": "719K views \u00b7 2K likes \u00b7 188 comments",
+      "viral_score": 345965.64,
+      "rank": 7
+    },
+    {
+      "source": "youtube",
+      "id": "PILa7LvGhBU",
+      "title": "Newborn nights as a mom of 5, solo shift\ud83d\udc76\ud83c\udffc\ud83d\udca4",
+      "url": "https://www.youtube.com/watch?v=PILa7LvGhBU",
+      "author": "AnnaTwinsies",
+      "description": "",
+      "views": 657767,
+      "likes": 16232,
+      "saves": 0,
+      "comments": 226,
+      "published_at": "2026-10-24T15:00:44Z",
+      "engagement_summary": "658K views \u00b7 16K likes \u00b7 226 comments",
+      "viral_score": 321653.04,
       "rank": 8
     },
     {
       "source": "youtube",
-      "id": "ntalJo_BMTQ",
-      "title": "Po Po | Aimaan Vlogs | Part 09 #youtubeshorts #funnyvideo #smile  #trendingvideo #shortsfeed #shorts",
-      "url": "https://www.youtube.com/watch?v=ntalJo_BMTQ",
-      "author": "Aimaan Vlogs",
-      "description": "Po Po | Aimaan Vlogs | Part 09 #youtubeshorts #funnyvideo #smile #trendingvideo #shortsfeed #shorts Like \u2764\ufe0f Comment ...",
-      "views": 482566,
-      "likes": 2210,
+      "id": "mAeiF1kMyLM",
+      "title": "Baby waking at night? \ud83d\ude34 Want to know more? Watch the full video on my channel",
+      "url": "https://www.youtube.com/watch?v=mAeiF1kMyLM",
+      "author": "Baby Sleep Club",
+      "description": "",
+      "views": 657474,
+      "likes": 6486,
       "saves": 0,
-      "comments": 18,
-      "published_at": "2026-11-03T02:30:03Z",
-      "engagement_summary": "483K views \u00b7 2K likes \u00b7 18 comments",
-      "viral_score": 232433.76,
+      "comments": 50,
+      "published_at": "2026-11-14T13:15:12Z",
+      "engagement_summary": "657K views \u00b7 6K likes \u00b7 50 comments",
+      "viral_score": 317940.48,
       "rank": 9
     },
     {
       "source": "youtube",
-      "id": "V1eUSHJpP0o",
-      "title": "Po Po | Aimaan Vlogs | Part 12 #youtubeshorts #funnyvideo #smile  #trendingvideo #shortsfeed #shorts",
-      "url": "https://www.youtube.com/watch?v=V1eUSHJpP0o",
+      "id": "uLZnNto1_dA",
+      "title": "\u090f \u092d\u0941\u0906 \u092e\u0947\u0930\u0940 \u0926\u093e\u0926\u0940 \u0915\u0940 \u092c\u0947\u091f\u0940 \ud83d\ude01\ud83d\ude01| Part 04  | Aimaan Vlogs #shorts #shortvideo #shortsfeed #funny #family",
+      "url": "https://www.youtube.com/watch?v=uLZnNto1_dA",
       "author": "Aimaan Vlogs",
-      "description": "Po Po | Aimaan Vlogs | Part 12 #youtubeshorts #funnyvideo #smile #trendingvideo #shortsfeed #shorts Like \u2764\ufe0f Comment ...",
-      "views": 480862,
-      "likes": 2302,
+      "description": "\u090f \u092d\u0941\u0906 \u092e\u0947\u0930\u0940 \u0926\u093e\u0926\u0940 \u0915\u0940 \u092c\u0947\u091f\u0940 | Part 04 | Aimaan Vlogs #shorts #shortvideo #shortsfeed #funny #family Like ...",
+      "views": 575886,
+      "likes": 4363,
       "saves": 0,
-      "comments": 32,
-      "published_at": "2026-11-04T16:28:50Z",
-      "engagement_summary": "481K views \u00b7 2K likes \u00b7 32 comments",
-      "viral_score": 231654.0,
+      "comments": 24,
+      "published_at": "2026-11-12T03:43:00Z",
+      "engagement_summary": "576K views \u00b7 4K likes \u00b7 24 comments",
+      "viral_score": 278004.6,
       "rank": 10
     }
   ],
@@ -238,13 +238,13 @@
       "url": "https://www.youtube.com/watch?v=7gPhMRNmYHI",
       "author": "K. Tze \u2013 Friendly Gaming",
       "description": "Baby Mario needs to go potty in this Super Mario Odyssey short. He should be sleeping right now. Instead Baby Mario has to go to ...",
-      "views": 2779856,
-      "likes": 24726,
+      "views": 3233260,
+      "likes": 28067,
       "saves": 0,
-      "comments": 89,
+      "comments": 105,
       "published_at": "2026-10-24T12:00:12Z",
-      "engagement_summary": "2.8M views \u00b7 25K likes \u00b7 89 comments",
-      "viral_score": 1343264.28,
+      "engagement_summary": "3.2M views \u00b7 28K likes \u00b7 105 comments",
+      "viral_score": 1562106.72,
       "rank": 1
     },
     {
@@ -254,29 +254,29 @@
       "url": "https://www.youtube.com/watch?v=T7Vv8qVrJV0",
       "author": "The Healthy Habitat",
       "description": "",
-      "views": 2365313,
-      "likes": 61069,
+      "views": 2536761,
+      "likes": 64412,
       "saves": 0,
-      "comments": 1977,
+      "comments": 2051,
       "published_at": "2026-10-28T15:35:30Z",
-      "engagement_summary": "2.4M views \u00b7 61K likes \u00b7 2K comments",
-      "viral_score": 1158046.8,
+      "engagement_summary": "2.5M views \u00b7 64K likes \u00b7 2K comments",
+      "viral_score": 1241571.96,
       "rank": 2
     },
     {
       "source": "youtube",
-      "id": "qOA2W_tvK-w",
-      "title": "Tiny Shaolin Baby Takes His Training WAY Too Seriously! \ud83d\ude02\ud83e\udd4b",
-      "url": "https://www.youtube.com/watch?v=qOA2W_tvK-w",
-      "author": "Master & Mini",
-      "description": "This little Kung Fu student has the confidence of a true Shaolin master! One tiny warrior, one patient master, and a training ...",
-      "views": 1530536,
-      "likes": 6389,
+      "id": "JhZ9861cc1w",
+      "title": "Cry Babies Sleep Routine Jenna | Bedtime Routine Doll",
+      "url": "https://www.youtube.com/watch?v=JhZ9861cc1w",
+      "author": "Basic Fun UK",
+      "description": "Meet Cry Babies Sleep Routine Jenna, the interactive doll who helps little ones learn their own bedtime routine. Get Jenna ready ...",
+      "views": 2124953,
+      "likes": 7,
       "saves": 0,
-      "comments": 17,
-      "published_at": "2026-10-21T16:44:59Z",
-      "engagement_summary": "1.5M views \u00b7 6K likes \u00b7 17 comments",
-      "viral_score": 736963.44,
+      "comments": 0,
+      "published_at": "2026-11-03T13:53:01Z",
+      "engagement_summary": "2.1M views \u00b7 7 likes",
+      "viral_score": 1019979.96,
       "rank": 3
     },
     {
@@ -286,13 +286,13 @@
       "url": "https://www.youtube.com/watch?v=kakFgw55i-E",
       "author": "Aimaan Vlogs",
       "description": "Po Po | Aimaan Vlogs | Part 02 #youtubeshorts #funnyvideo #smile #trendingvideo #shortsfeed #shorts Like \u2764\ufe0f Comment ...",
-      "views": 1287410,
-      "likes": 5970,
+      "views": 1421213,
+      "likes": 6584,
       "saves": 0,
-      "comments": 78,
+      "comments": 83,
       "published_at": "2026-11-01T03:37:27Z",
-      "engagement_summary": "1.3M views \u00b7 6K likes \u00b7 78 comments",
-      "viral_score": 620134.08,
+      "engagement_summary": "1.4M views \u00b7 7K likes \u00b7 83 comments",
+      "viral_score": 684582.36,
       "rank": 4
     },
     {
@@ -302,30 +302,14 @@
       "url": "https://www.youtube.com/watch?v=fsS3dPNzMjY",
       "author": "Tara official ",
       "description": "",
-      "views": 1245595,
-      "likes": 21272,
+      "views": 1289984,
+      "likes": 21882,
       "saves": 0,
-      "comments": 595,
+      "comments": 611,
       "published_at": "2026-11-05T05:53:10Z",
-      "engagement_summary": "1.2M views \u00b7 21K likes \u00b7 595 comments",
-      "viral_score": 605757.72,
+      "engagement_summary": "1.3M views \u00b7 22K likes \u00b7 611 comments",
+      "viral_score": 627289.8,
       "rank": 5
-    },
-    {
-      "source": "youtube",
-      "id": "JhZ9861cc1w",
-      "title": "Cry Babies Sleep Routine Jenna | Bedtime Routine Doll",
-      "url": "https://www.youtube.com/watch?v=JhZ9861cc1w",
-      "author": "Basic Fun UK",
-      "description": "Meet Cry Babies Sleep Routine Jenna, the interactive doll who helps little ones learn their own bedtime routine. Get Jenna ready ...",
-      "views": 1057330,
-      "likes": 3,
-      "saves": 0,
-      "comments": 0,
-      "published_at": "2026-11-03T13:53:01Z",
-      "engagement_summary": "1.1M views \u00b7 3 likes",
-      "viral_score": 507519.48,
-      "rank": 6
     },
     {
       "source": "youtube",
@@ -334,14 +318,30 @@
       "url": "https://www.youtube.com/watch?v=ekAjNwyKY28",
       "author": "Pinkush Godara",
       "description": "",
-      "views": 628217,
-      "likes": 8548,
+      "views": 869859,
+      "likes": 10814,
       "saves": 0,
-      "comments": 48,
+      "comments": 56,
       "published_at": "2026-11-04T10:30:25Z",
-      "engagement_summary": "628K views \u00b7 9K likes \u00b7 48 comments",
-      "viral_score": 304638.72,
-      "rank": 8
+      "engagement_summary": "870K views \u00b7 11K likes \u00b7 56 comments",
+      "viral_score": 421445.52,
+      "rank": 6
+    },
+    {
+      "source": "youtube",
+      "id": "savZbfGa1NY",
+      "title": "Baby Mario Won&#39;t Stop Pooping \ud83d\udca9\ud83d\ude02 Super Mario Odyssey Story",
+      "url": "https://www.youtube.com/watch?v=savZbfGa1NY",
+      "author": "K. Tze \u2013 Friendly Gaming",
+      "description": "Baby Mario won't stop pooping in this Super Mario Odyssey story. Now he cries because he hates getting his diaper changed!",
+      "views": 719297,
+      "likes": 1765,
+      "saves": 0,
+      "comments": 188,
+      "published_at": "2026-11-21T13:53:08Z",
+      "engagement_summary": "719K views \u00b7 2K likes \u00b7 188 comments",
+      "viral_score": 345965.64,
+      "rank": 7
     },
     {
       "source": "youtube",
@@ -350,45 +350,45 @@
       "url": "https://www.youtube.com/watch?v=PILa7LvGhBU",
       "author": "AnnaTwinsies",
       "description": "",
-      "views": 625513,
-      "likes": 15792,
+      "views": 657767,
+      "likes": 16232,
       "saves": 0,
-      "comments": 214,
+      "comments": 226,
       "published_at": "2026-10-24T15:00:44Z",
-      "engagement_summary": "626K views \u00b7 16K likes \u00b7 214 comments",
-      "viral_score": 306008.4,
-      "rank": 7
+      "engagement_summary": "658K views \u00b7 16K likes \u00b7 226 comments",
+      "viral_score": 321653.04,
+      "rank": 8
     },
     {
       "source": "youtube",
-      "id": "ntalJo_BMTQ",
-      "title": "Po Po | Aimaan Vlogs | Part 09 #youtubeshorts #funnyvideo #smile  #trendingvideo #shortsfeed #shorts",
-      "url": "https://www.youtube.com/watch?v=ntalJo_BMTQ",
-      "author": "Aimaan Vlogs",
-      "description": "Po Po | Aimaan Vlogs | Part 09 #youtubeshorts #funnyvideo #smile #trendingvideo #shortsfeed #shorts Like \u2764\ufe0f Comment ...",
-      "views": 482566,
-      "likes": 2210,
+      "id": "mAeiF1kMyLM",
+      "title": "Baby waking at night? \ud83d\ude34 Want to know more? Watch the full video on my channel",
+      "url": "https://www.youtube.com/watch?v=mAeiF1kMyLM",
+      "author": "Baby Sleep Club",
+      "description": "",
+      "views": 657474,
+      "likes": 6486,
       "saves": 0,
-      "comments": 18,
-      "published_at": "2026-11-03T02:30:03Z",
-      "engagement_summary": "483K views \u00b7 2K likes \u00b7 18 comments",
-      "viral_score": 232433.76,
+      "comments": 50,
+      "published_at": "2026-11-14T13:15:12Z",
+      "engagement_summary": "657K views \u00b7 6K likes \u00b7 50 comments",
+      "viral_score": 317940.48,
       "rank": 9
     },
     {
       "source": "youtube",
-      "id": "V1eUSHJpP0o",
-      "title": "Po Po | Aimaan Vlogs | Part 12 #youtubeshorts #funnyvideo #smile  #trendingvideo #shortsfeed #shorts",
-      "url": "https://www.youtube.com/watch?v=V1eUSHJpP0o",
+      "id": "uLZnNto1_dA",
+      "title": "\u090f \u092d\u0941\u0906 \u092e\u0947\u0930\u0940 \u0926\u093e\u0926\u0940 \u0915\u0940 \u092c\u0947\u091f\u0940 \ud83d\ude01\ud83d\ude01| Part 04  | Aimaan Vlogs #shorts #shortvideo #shortsfeed #funny #family",
+      "url": "https://www.youtube.com/watch?v=uLZnNto1_dA",
       "author": "Aimaan Vlogs",
-      "description": "Po Po | Aimaan Vlogs | Part 12 #youtubeshorts #funnyvideo #smile #trendingvideo #shortsfeed #shorts Like \u2764\ufe0f Comment ...",
-      "views": 480862,
-      "likes": 2302,
+      "description": "\u090f \u092d\u0941\u0906 \u092e\u0947\u0930\u0940 \u0926\u093e\u0926\u0940 \u0915\u0940 \u092c\u0947\u091f\u0940 | Part 04 | Aimaan Vlogs #shorts #shortvideo #shortsfeed #funny #family Like ...",
+      "views": 575886,
+      "likes": 4363,
       "saves": 0,
-      "comments": 32,
-      "published_at": "2026-11-04T16:28:50Z",
-      "engagement_summary": "481K views \u00b7 2K likes \u00b7 32 comments",
-      "viral_score": 231654.0,
+      "comments": 24,
+      "published_at": "2026-11-12T03:43:00Z",
+      "engagement_summary": "576K views \u00b7 4K likes \u00b7 24 comments",
+      "viral_score": 278004.6,
       "rank": 10
     }
   ],
@@ -396,13 +396,13 @@
     "top_post_meta": {
       "title": "Baby Mario needs to go potty",
       "source": "youtube",
-      "engagement": "2.8M views \u00b7 25K likes \u00b7 89 comments",
-      "viral_score": 1343264.28,
+      "engagement": "3.2M views \u00b7 28K likes \u00b7 105 comments",
+      "viral_score": 1562106.72,
       "url": "https://www.youtube.com/watch?v=7gPhMRNmYHI"
     },
-    "blog": "Here's a blog post template for My Beloved Sleep, inspired by the viral YouTube video and tailored to your brand voice and target audience:\n\n---\n\n**Blog Post Template: My Beloved Sleep**\n\n---\n\n**1. SEO Title:**\n\nPotty Training Toddlers: Gentle Guidance for Singapore Parents (Inspired by \"Baby Mario\")\n\n**2. Meta Description:**\n\nFeeling overwhelmed by potty training? Discover gentle, science-backed strategies for your toddler, perfect for Singapore families. Let's make it a positive journey!\n\n**3. Intro Hook:**\n\nOh, the glorious, messy, and sometimes utterly baffling world of toddlerhood! We've all seen those viral moments that capture the essence of our little ones' personalities \u2013 and sometimes, their emerging independence. If you've recently stumbled upon a certain cheerful video featuring a determined little character embracing the potty, you're not alone. It\u2019s a sweet reminder of how much our children are learning and growing, and how eager they are to master new skills.\n\nAs parents, especially here in Singapore, we're often juggling so much. The desire to support our children's milestones is immense, but the reality of exhaustion and the sheer volume of information can feel overwhelming. It's completely understandable to feel a mix of excitement and apprehension when it comes to big steps like potty training. Remember, you're doing a wonderful job, and we're here to offer a calm, evidence-based perspective to guide you.\n\n**4. H2 Section Headings:**\n\n*   **Understanding Readiness: Is Your Little One Truly Ready?**\n    *   We'll explore the key signs that indicate your toddler is developmentally prepared for potty training, moving beyond just age.\n\n*   **The Gentle Approach: Building Positive Associations with the Potty.**\n    *   Discover how to make the potty a positive and encouraging experience, fostering a sense of curiosity rather than pressure.\n\n*   **Consistency is Key: Creating a Supportive Routine That Works.**\n    *   Learn practical strategies for establishing a consistent potty routine that fits your family's lifestyle, even with a busy Singaporean schedule.\n\n*   **Navigating Setbacks: Embracing Accidents as Learning Opportunities.**\n    *   We'll provide reassurance and actionable advice for handling accidents with empathy and patience, turning them into valuable learning moments.\n\n*   **The Role of Play and Positive Reinforcement: Making Potty Training Fun.**\n    *   Explore creative and engaging ways to incorporate play and positive reinforcement to celebrate your child's successes and build their confidence.\n\n**5. Call to Action (CTA):**\n\nReady to embark on your potty training journey with confidence and a touch of calm? We understand that every child and every family is unique. Let's chat about your specific needs and how we can support you in making this a positive and stress-free milestone.\n\n**Book your complimentary 15-minute discovery call with My Beloved Sleep today and let's create a supportive, science-backed plan for your family.**\n\n---",
-    "instagram_carousel": "Here is a 5-slide Instagram carousel for My Beloved Sleep, focusing on early potty readiness signs for babies:\n\n---\n\n## Instagram Carousel: \"Baby Mario Needs to Go Potty?\"\n\n**Slide 1: Headline**\nLittle Signs: Is Baby Ready for Potty?\n\n**Body:**\nYour baby might be hinting at potty readiness! Look for subtle cues that show they're aware of their body.\n\n**Visual Direction:**\nA warm, soft-focus image of a baby looking curiously at their diaper or the toilet. Perhaps a gentle parent hand reaching towards the baby.\n\n---\n\n**Slide 2: Headline**\nThe \"Potty Dance\" & Other Clues\n\n**Body:**\nDoes your little one pause, grunt, or even hide when they need to go? These are big signals!\n\n**Visual Direction:**\nA playful illustration or photo of a baby doing a \"potty dance\" or making a funny face.\n\n---\n\n**Slide 3: Headline**\nDry Diapers: A Key Indicator\n\n**Body:**\nConsistently dry diapers for longer stretches, especially after naps, suggest good bladder control development.\n\n**Visual Direction:**\nA clean, bright image of a baby with a dry diaper, perhaps looking happy and comfortable.\n\n---\n\n**Slide 4: Headline**\nInterest in the Potty? Follow Them!\n\n**Body:**\nIf they show curiosity about the toilet or potty chair, it's a wonderful sign to explore together.\n\n**Visual Direction:**\nA sweet image of a baby looking with interest at a small potty chair or the adult toilet.\n\n---\n\n**Slide 5: Headline**\nGentle Steps: Start the Conversation\n\n**Body:**\nWhen you see these signs, begin introducing the potty gently. Patience is key to success!\n\n**Visual Direction:**\nA serene image of a parent sitting with their baby near a potty chair, smiling and talking softly.\n\n---\n\n## Instagram Caption:\n\n**Hook:** Feeling like your little one is sending subtle signals about the potty? You're not imagining it! \ud83c\udf1f\n\n**Value:** We know navigating early potty readiness can feel like a guessing game, especially when sleep is already a priority. At My Beloved Sleep, we believe in a gentle, responsive approach. This carousel highlights key signs your baby might be ready to start exploring the potty, from those tell-tale grunts and pauses to consistently dry diapers. Understanding these cues empowers you to follow your child's lead, making the process less stressful and more successful. Remember, every child develops at their own pace, and these are just early indicators.\n\n**Save CTA:** Save this post for those moments you wonder if it's time to start the potty conversation!\n\n**Hashtags:**\n#pottytraining #babypotty #earlypotty #pottyreadiness #parentingtips #singaporemom #",
-    "reel_script": "Here's a 60-second Reel script for My Beloved Sleep on \"Baby Mario needs to go potty,\" tailored for your brand voice and target audience:\n\n---\n\n**Reel Title:** \"Baby Mario Needs to Go Potty? Gentle Steps for Early Signs!\"\n\n**(0-3s) HOOK**\n\n**Spoken:** \"Is your little one starting to show signs they might need to go potty?\"\n\n**[Visual:** Close-up of a baby's face, looking curious or a little wiggly. Soft, warm lighting. Upbeat but gentle background music starts.]\n\n**On-screen text:** \"Is it time for potty training?\"\n\n**(4-15s) PROBLEM**\n\n**Spoken:** \"You're probably wondering, 'Are they really ready?' or 'Am I missing the cues?' It's completely normal to feel a little overwhelmed. You're juggling so much, and figuring out this next big step can feel like another puzzle.\"\n\n**[Visual:** Quick cuts showing a parent looking a little tired but loving, perhaps holding a baby. Maybe a shot of a diaper bin. The music becomes slightly more empathetic.]\n\n**On-screen text:** \"Feeling unsure about potty cues?\"\n\n**(16-35s) INSIGHT**\n\n**Spoken:** \"The truth is, there's no magic age. It's more about readiness cues. Think of it like your baby telling you, 'Mommy, Daddy, I'm feeling something!' They might be becoming more aware of their bodies, showing interest in the potty, or even telling you *after* they've gone. These are your gentle invitations to start exploring.\"\n\n**[Visual:** A parent patiently observing their baby. A shot of a baby pointing or looking down. Maybe a graphic with simple icons representing awareness, interest, and communication. The music becomes more hopeful and encouraging.]\n\n**On-screen text:** \"It's about readiness, not age!\"\n\n**(36-50s) SOLUTION**\n\n**Spoken:** \"At My Beloved Sleep, we believe in a gentle, pressure-free approach. Start by introducing the potty in a fun, low-stakes way. Let them sit on it clothed, read books about it, and celebrate *any* interest. When you see those early cues \u2013 a pause, a squat, a change in expression \u2013 offer the potty calmly",
+    "blog": "Here's a blog post template for My Beloved Sleep, designed to resonate with Singaporean parents and inspired by the viral \"Baby Mario needs to go potty\" video:\n\n---\n\n## Blog Post Template:\n\n**1. SEO Title:**\n\n*   **Option 1 (Focus on Sleep & Potty Training):** Singapore Parents: Gentle Potty Training & Sleep Success for Your Little One\n*   **Option 2 (Broader Sleep Focus):** Beyond the Viral Video: Nurturing Healthy Sleep Habits for Your Singaporean Baby\n*   **Option 3 (Directly Addressing the Trend):** Potty Training Buzz & Baby Sleep: A Singapore Parent's Guide\n\n**2. Meta Description:**\n\nStruggling with baby sleep and potty training? Get expert, empathetic advice for Singapore parents. Reassurance & practical steps for a rested family.\n\n**3. Intro Hook:**\n\nOh, the joys of parenthood! We've all seen those viral moments that capture the essence of our little ones' quirky journeys, haven't we? Whether it's a funny video about a toddler's urgent need for the potty or a sleepless night that feels like it's lasted an eternity, these experiences can often leave us feeling a mix of amusement, exhaustion, and a touch of \"am I doing this right?\"\n\nAs parents in Singapore, navigating the demands of raising happy, healthy children while juggling our own lives is a unique adventure. You're doing an incredible job, and we understand the deep desire to support your child's development in every way possible, from their sleep patterns to their independence. That's why we're here to offer a steady hand and a wealth of knowledge, grounded in science and delivered with the warmth and empathy you deserve.\n\n**4. H2 Section Headings with 1-Sentence Descriptions:**\n\n*   **Understanding the \"Why\" Behind Potty Urges and Sleep:** Explore the fascinating connections between a child's developing bladder control and their sleep cycles.\n*   **From Viral Moments to Practical Strategies: A Singaporean Parent's Perspective:** Learn how to translate those trending glimpses of potty training into actionable steps for your family.\n*   **Building a Foundation for Healthy Sleep Habits (Even During Potty Training):** Discover how to maintain consistent sleep routines without derailing your progress.\n*   **Signs Your Child Might Be Ready for Potty Training (and How to Support Them):** Empathetically identify the developmental cues that indicate readiness for this significant milestone.\n*   **When to Seek Expert Guidance: Navigating Potty Training and Sleep Challenges:** Understand when to reach out for professional support to ensure a smooth and positive experience.\n\n**5. Call to Action:**\n\nFeeling overwhelmed by the journey of potty training or the puzzle of baby sleep? You don't have to navigate these challenges alone. We're here to offer personalized support and evidence-based strategies tailored to your family's unique needs.\n\n**Book your free 15-minute discovery call with our certified baby sleep consultants today at mybelovedsleep.com. Let's chat about how we can help you and your little one find more rest and joy.**\n\n---",
+    "instagram_carousel": "Here is a 5-slide Instagram carousel and caption for My Beloved Sleep, focusing on the topic of early potty readiness for babies.\n\n---\n\n## Instagram Carousel: \"Baby Mario Needs to Go Potty\"\n\n**Slide 1**\n\n*   **Headline:** Is Your Baby Ready for Potty?\n*   **Body:** Signs of readiness go beyond age. Observe your little one's cues!\n*   **Visual Direction:** A soft-focus, warm image of a parent gently holding their baby, perhaps near a changing table, with a curious or observant expression on the baby's face. Pastel colours.\n\n**Slide 2**\n\n*   **Headline:** Watch for These Early Signals\n*   **Body:** Does your baby show interest or tell you? These are key!\n*   **Visual Direction:** A split image. One side shows a baby looking intently at the potty or toilet. The other side shows a baby pointing or making a specific gesture. Use gentle illustrations or simple icons.\n\n**Slide 3**\n\n*   **Headline:** Potty Training: It's a Journey\n*   **Body:** Patience and consistency are your best friends. Celebrate small wins!\n*   **Visual Direction:** A visual metaphor of a gentle, winding path. Perhaps a path made of soft fabric or gentle, flowing lines. Could also show a parent and child walking hand-in-hand.\n\n**Slide 4**\n\n*   **Headline:** Simple Steps to Start Today\n*   **Body:** Introduce the potty in a fun, relaxed way. No pressure!\n*   **Visual Direction:** A bright, cheerful image of a baby sitting on a child-sized potty (not necessarily using it), looking engaged and happy. Could have a few soft toys nearby.\n\n**Slide 5**\n\n*   **Headline:** We're Here to Support You\n*   **Body:** Feeling overwhelmed? Our experts can guide your family's journey.\n*   **Visual Direction:** A warm, inviting photo of a My Beloved Sleep consultant smiling kindly, perhaps with a baby or toddler in their arms, or a stylized graphic with the My Beloved Sleep logo and contact information subtly integrated.\n\n---\n\n## Instagram Caption:\n\n**Hook:** \"Baby Mario needs to go potty!\" Does that sound familiar? \ud83d\udebd\u2728\n\n**Value:** We know navigating early potty readiness can feel like a big step, and for many parents, especially first-timers, there's a lot of uncertainty. At My Beloved Sleep, we believe in empowering you with understanding and gentle guidance. It's not about hitting milestones by a certain age, but about recognizing your baby's unique cues and supporting their natural development. This carousel highlights the subtle signs your little one might be showing, the importance of a patient approach, and simple ways to introduce the potty without pressure. Remember, every child is different, and there's no",
+    "reel_script": "Here's a 60-second Reel script for My Beloved Sleep, focusing on the \"Baby Mario needs to go potty\" concept, tailored for your brand voice and target audience:\n\n---\n\n**Reel Title:** \"Is Your Little Star Ready to Shine? \u2728 Potty Training Readiness Signs\"\n\n**(0-3 seconds - Hook)**\n\n**Spoken:** \"Heard the whispers of 'Baby Mario needs to go potty'?\"\n\n**[Visual:** Quick, playful montage of a baby's cute face, maybe a gentle hand reaching out to a diaper, then a close-up of a curious baby looking around.]\n\n**On-screen text:** \"Is it time for the potty adventure?\"\n\n---\n\n**(4-15 seconds - Problem)**\n\n**Spoken:** \"As parents in Southeast Asia, we're juggling so much. And when our little ones start showing signs of readiness, it can feel like another mountain to climb. Are we reading the cues right? Are we *too* early? Or *too* late?\"\n\n**[Visual:** Split screen: one side shows a slightly overwhelmed parent looking at a calendar, the other side shows a baby looking a bit uncomfortable or squirming.]\n\n**On-screen text:** \"Feeling overwhelmed by potty readiness cues?\"\n\n---\n\n**(16-35 seconds - Insight)**\n\n**Spoken:** \"We get it. It's a huge milestone, and the pressure can feel immense. But here\u2019s the science-backed truth: readiness isn't about age, it's about development. Think of it like your baby's amazing brain and body telling you, 'I'm ready for this next step!'\"\n\n**[Visual:** Gentle animation illustrating brain development or a baby's increasing physical control. Could transition to a parent calmly observing their baby.]\n\n**On-screen text:** \"Readiness = Development, not just age!\"\n\n---\n\n**(36-50 seconds - Solution)**\n\n**Spoken:** \"Look for these subtle, yet significant, signs: Does your little one stay dry for longer stretches? Do they communicate their need to go, perhaps with a grunt, a wiggle, or a pointed finger? Are they showing interest in the potty or toilet? These are your 'Baby Mario' moments \u2013 the perfect invitation to start exploring potty use together.\"\n\n**[Visual:** A series of short, sweet clips",
     "thumbnail_spec": {
       "blog_og": {
         "size": "1200x628px",
@@ -428,21 +428,21 @@
           "result": "success",
           "attempts": 1,
           "errors": [],
-          "timestamp": "2026-11-16T01:50:19.536946"
+          "timestamp": "2026-11-23T02:30:13.030052"
         },
         {
           "label": "IG carousel",
           "result": "success",
           "attempts": 1,
           "errors": [],
-          "timestamp": "2026-11-16T01:50:42.000324"
+          "timestamp": "2026-11-23T02:30:35.793328"
         },
         {
           "label": "Reel script",
           "result": "success",
           "attempts": 1,
           "errors": [],
-          "timestamp": "2026-11-16T01:51:04.275081"
+          "timestamp": "2026-11-23T02:30:58.331961"
         }
       ]
     }
@@ -450,49 +450,49 @@
   "gaps": [
     {
       "priority": "high",
-      "title": "Consistent, Engaging Content Across Platforms",
-      "why": "Competitors with active social media presence consistently post valuable content. My Beloved Sleep appears to have a minimal or inactive social media presence, missing opportunities to connect with potential clients.",
-      "action": "1. Develop a weekly content calendar with 3-5 posts. 2. Schedule posts across Instagram and Facebook using a scheduling tool.",
+      "title": "Consistent, Engaging Social Media Content Strategy",
+      "why": "Competitors with active social media presence consistently share valuable, relatable content. This builds community and trust, driving engagement and brand loyalty.",
+      "action": "1. Develop a content calendar with daily themes (e.g., Monday Motivation, Tip Tuesday). 2. Create visually appealing graphics and short video clips for each post.",
       "effort": "2-3 hours",
-      "impact": "quick win"
+      "impact": "medium term"
     },
     {
       "priority": "high",
       "title": "Leveraging User-Generated Content and Testimonials",
-      "why": "Active competitors often showcase client success stories and testimonials. This builds trust and social proof, which is currently absent for My Beloved Sleep.",
-      "action": "1. Reach out to past clients for testimonials and permission to share. 2. Create visually appealing graphics for sharing these testimonials.",
+      "why": "Competitors actively showcase client success stories and positive feedback. This social proof is highly persuasive and builds credibility for their services.",
+      "action": "1. Actively solicit testimonials from satisfied clients via email. 2. Create a dedicated section on the website and social media for sharing these testimonials.",
       "effort": "30 min",
       "impact": "quick win"
     },
     {
       "priority": "medium",
-      "title": "Targeted Content Addressing Specific Sleep Challenges",
-      "why": "Successful sleep consultants create content that directly addresses common parental sleep struggles. My Beloved Sleep's current output lacks this specificity, making it less relatable.",
-      "action": "1. Identify 3-5 common sleep issues parents face. 2. Create short, actionable tips for each issue in blog post or carousel format.",
+      "title": "Clear and Compelling Service Offerings",
+      "why": "Competitors clearly articulate their different service packages and the benefits they provide. This makes it easy for potential clients to understand what's offered and choose the best fit.",
+      "action": "1. Refine service descriptions on the website to highlight key outcomes. 2. Create a downloadable PDF outlining all service options and pricing.",
       "effort": "2-3 hours",
       "impact": "medium term"
     },
     {
       "priority": "medium",
-      "title": "Interactive Content to Boost Engagement",
-      "why": "Competitors utilize polls, Q&As, and live sessions to foster community and gather insights. My Beloved Sleep is missing these engagement opportunities.",
-      "action": "1. Implement weekly Instagram Story polls on sleep-related topics. 2. Host a monthly 'Ask Me Anything' session on Instagram Live.",
+      "title": "Interactive Q&A Sessions and Live Content",
+      "why": "Competitors often host live Q&A sessions or webinars, directly engaging with their audience. This fosters a sense of community and positions them as accessible experts.",
+      "action": "1. Schedule a weekly or bi-weekly live Q&A session on Instagram or Facebook. 2. Promote these sessions in advance through social media and email.",
       "effort": "2-3 hours",
       "impact": "medium term"
     },
     {
       "priority": "low",
-      "title": "Visually Appealing and Branded Social Media Graphics",
-      "why": "Competitors often use consistent branding and visually appealing graphics that are easy to digest. My Beloved Sleep's current visual presence may be inconsistent or underdeveloped.",
-      "action": "1. Create a set of branded templates for social media posts. 2. Ensure all visuals align with the My Beloved Sleep brand identity.",
+      "title": "Building an Email List for Direct Communication",
+      "why": "Competitors utilize email marketing to nurture leads and share exclusive content. This allows for more personalized communication and direct promotion of services.",
+      "action": "1. Implement a lead magnet (e.g., free sleep guide) to encourage email sign-ups. 2. Set up an automated welcome email sequence for new subscribers.",
       "effort": "1 day",
       "impact": "long term"
     },
     {
       "priority": "low",
       "title": "Strategic Use of Relevant Hashtags",
-      "why": "Active competitors employ a range of relevant hashtags to increase discoverability. My Beloved Sleep may not be utilizing hashtags effectively to reach a wider audience.",
-      "action": "1. Research and compile a list of 20-30 relevant, niche hashtags. 2. Incorporate a mix of broad and specific hashtags into all social media posts.",
+      "why": "Competitors use a variety of relevant and niche hashtags to increase the discoverability of their content. This helps them reach a wider, targeted audience.",
+      "action": "1. Research and compile a list of 20-30 relevant hashtags across different categories. 2. Consistently use a mix of broad and specific hashtags in all social media posts.",
       "effort": "30 min",
       "impact": "quick win"
     }
@@ -500,22 +500,6 @@
   "competitors": [
     {
       "name": "@takingcarababies",
-      "url": "",
-      "weekly_views": 5000,
-      "pages_scraped": 0,
-      "recent_titles": [],
-      "error": null
-    },
-    {
-      "name": "@the.peaceful.sleeper",
-      "url": "",
-      "weekly_views": 5000,
-      "pages_scraped": 0,
-      "recent_titles": [],
-      "error": null
-    },
-    {
-      "name": "@riniegupta",
       "url": "",
       "weekly_views": 5000,
       "pages_scraped": 0,
@@ -539,6 +523,14 @@
       "error": null
     },
     {
+      "name": "@riniegupta",
+      "url": "",
+      "weekly_views": 5000,
+      "pages_scraped": 0,
+      "recent_titles": [],
+      "error": null
+    },
+    {
       "name": "@babysleepconsultant",
       "url": "",
       "weekly_views": 5000,
@@ -547,7 +539,7 @@
       "error": null
     },
     {
-      "name": "@sleepbysteph",
+      "name": "@the.peaceful.sleeper",
       "url": "",
       "weekly_views": 5000,
       "pages_scraped": 0,
@@ -564,6 +556,14 @@
     },
     {
       "name": "@cozybabysleep",
+      "url": "",
+      "weekly_views": 5000,
+      "pages_scraped": 0,
+      "recent_titles": [],
+      "error": null
+    },
+    {
+      "name": "@sleepbysteph",
       "url": "",
       "weekly_views": 5000,
       "pages_scraped": 0,
@@ -594,55 +594,13 @@
         "weekly_views": 190000,
         "discovery_sources": [
           {
-            "label": "Baby and Toddler Sleep Expert (@takingcarababies)",
+            "label": "Taking Cara Babies: Baby and Toddler Sleep Expert ",
             "url": "https://www.instagram.com/takingcarababies/?hl=en",
             "via": "Google search"
           }
         ],
         "data_known": true,
         "discovery_score": 1900000
-      },
-      {
-        "handle": "the.peaceful.sleeper",
-        "name": "@the.peaceful.sleeper",
-        "market": "local",
-        "followers": 0,
-        "growth_30d": 0,
-        "grade": "\u2014",
-        "instagram_url": "https://www.instagram.com/the.peaceful.sleeper/",
-        "socialblade_url": "",
-        "website_url": "",
-        "weekly_views": 0,
-        "discovery_sources": [
-          {
-            "label": "The Peaceful Sleeper",
-            "url": "https://www.instagram.com/the.peaceful.sleeper/?hl=en",
-            "via": "Google search"
-          }
-        ],
-        "data_known": false,
-        "discovery_score": 0
-      },
-      {
-        "handle": "riniegupta",
-        "name": "@riniegupta",
-        "market": "local",
-        "followers": 0,
-        "growth_30d": 0,
-        "grade": "\u2014",
-        "instagram_url": "https://www.instagram.com/riniegupta/",
-        "socialblade_url": "",
-        "website_url": "",
-        "weekly_views": 0,
-        "discovery_sources": [
-          {
-            "label": "Newborn, Baby & Toddler Sleep Consultant (@riniegu",
-            "url": "https://www.instagram.com/riniegupta/?hl=en",
-            "via": "Google search"
-          }
-        ],
-        "data_known": false,
-        "discovery_score": 0
       },
       {
         "handle": "babysleep.answers",
@@ -657,7 +615,7 @@
         "weekly_views": 0,
         "discovery_sources": [
           {
-            "label": "Sleep Consultant (@babysleep.answers) - Instagram",
+            "label": "M. Andrea de la Torre | Sleep Consultant (@babysle",
             "url": "https://www.instagram.com/babysleep.answers/?hl=en",
             "via": "Google search"
           }
@@ -680,6 +638,48 @@
           {
             "label": "Sleep Consultant (@just_chill_mama) - Rosey Davids",
             "url": "https://www.instagram.com/just_chill_mama/?hl=en",
+            "via": "Google search"
+          }
+        ],
+        "data_known": false,
+        "discovery_score": 0
+      },
+      {
+        "handle": "riniegupta",
+        "name": "@riniegupta",
+        "market": "local",
+        "followers": 0,
+        "growth_30d": 0,
+        "grade": "\u2014",
+        "instagram_url": "https://www.instagram.com/riniegupta/",
+        "socialblade_url": "",
+        "website_url": "",
+        "weekly_views": 0,
+        "discovery_sources": [
+          {
+            "label": "Rinie Gupta | Newborn, Baby & Toddler Sleep Consul",
+            "url": "https://www.instagram.com/riniegupta/?hl=en",
+            "via": "Google search"
+          }
+        ],
+        "data_known": false,
+        "discovery_score": 0
+      },
+      {
+        "handle": "babysleepconsultant",
+        "name": "@babysleepconsultant",
+        "market": "local",
+        "followers": 0,
+        "growth_30d": 0,
+        "grade": "\u2014",
+        "instagram_url": "https://www.instagram.com/babysleepconsultant/",
+        "socialblade_url": "",
+        "website_url": "",
+        "weekly_views": 0,
+        "discovery_sources": [
+          {
+            "label": "Baby Sleep Consultant NZ/AU (@babysleepconsultant)",
+            "url": "https://www.instagram.com/babysleepconsultant/?hl=en",
             "via": "Google search"
           }
         ],
@@ -701,7 +701,7 @@
         "weekly_views": 190000,
         "discovery_sources": [
           {
-            "label": "Baby and Toddler Sleep Expert (@takingcarababies)",
+            "label": "Taking Cara Babies: Baby and Toddler Sleep Expert ",
             "url": "https://www.instagram.com/takingcarababies/?hl=en",
             "via": "Google search"
           }
@@ -743,8 +743,29 @@
         "weekly_views": 0,
         "discovery_sources": [
           {
-            "label": "Sleep Consultant (@babysleep.answers)",
+            "label": "M. Andrea de la Torre | Sleep Consultant (@babysle",
             "url": "https://www.instagram.com/babysleep.answers/?hl=en",
+            "via": "Google search"
+          }
+        ],
+        "data_known": false,
+        "discovery_score": 0
+      },
+      {
+        "handle": "arestfulnight",
+        "name": "@arestfulnight",
+        "market": "global",
+        "followers": 0,
+        "growth_30d": 0,
+        "grade": "\u2014",
+        "instagram_url": "https://www.instagram.com/arestfulnight/",
+        "socialblade_url": "",
+        "website_url": "",
+        "weekly_views": 0,
+        "discovery_sources": [
+          {
+            "label": "Meg O'Leary | Infant & Child Sleep Expert (@arestf",
+            "url": "https://www.instagram.com/arestfulnight/?hl=en",
             "via": "Google search"
           }
         ],
@@ -764,34 +785,8 @@
         "weekly_views": 0,
         "discovery_sources": [
           {
-            "label": "Baby Sleep Consultant (@modernsleepmama)",
+            "label": "Shanna Walker, M.Ed. | Baby Sleep Consultant (@mod",
             "url": "https://www.instagram.com/modernsleepmama/?hl=en",
-            "via": "Google search"
-          },
-          {
-            "label": "Certified Child Sleep Consultant Near You",
-            "url": "https://familysleepinstitute.com/graduates/",
-            "via": "Google search"
-          }
-        ],
-        "data_known": false,
-        "discovery_score": 0
-      },
-      {
-        "handle": "riniegupta",
-        "name": "@riniegupta",
-        "market": "global",
-        "followers": 0,
-        "growth_30d": 0,
-        "grade": "\u2014",
-        "instagram_url": "https://www.instagram.com/riniegupta/",
-        "socialblade_url": "",
-        "website_url": "",
-        "weekly_views": 0,
-        "discovery_sources": [
-          {
-            "label": "Newborn, Baby & Toddler Sleep Consultant (@riniegu",
-            "url": "https://www.instagram.com/riniegupta/?hl=en",
             "via": "Google search"
           }
         ],
@@ -813,55 +808,13 @@
         "weekly_views": 190000,
         "discovery_sources": [
           {
-            "label": "Baby and Toddler Sleep Expert (@takingcarababies)",
+            "label": "Taking Cara Babies: Baby and Toddler Sleep Expert ",
             "url": "https://www.instagram.com/takingcarababies/?hl=en",
             "via": "Google search"
           }
         ],
         "data_known": true,
         "discovery_score": 1900000
-      },
-      {
-        "handle": "the.peaceful.sleeper",
-        "name": "@the.peaceful.sleeper",
-        "market": "local",
-        "followers": 0,
-        "growth_30d": 0,
-        "grade": "\u2014",
-        "instagram_url": "https://www.instagram.com/the.peaceful.sleeper/",
-        "socialblade_url": "",
-        "website_url": "",
-        "weekly_views": 0,
-        "discovery_sources": [
-          {
-            "label": "The Peaceful Sleeper",
-            "url": "https://www.instagram.com/the.peaceful.sleeper/?hl=en",
-            "via": "Google search"
-          }
-        ],
-        "data_known": false,
-        "discovery_score": 0
-      },
-      {
-        "handle": "riniegupta",
-        "name": "@riniegupta",
-        "market": "local",
-        "followers": 0,
-        "growth_30d": 0,
-        "grade": "\u2014",
-        "instagram_url": "https://www.instagram.com/riniegupta/",
-        "socialblade_url": "",
-        "website_url": "",
-        "weekly_views": 0,
-        "discovery_sources": [
-          {
-            "label": "Newborn, Baby & Toddler Sleep Consultant (@riniegu",
-            "url": "https://www.instagram.com/riniegupta/?hl=en",
-            "via": "Google search"
-          }
-        ],
-        "data_known": false,
-        "discovery_score": 0
       },
       {
         "handle": "babysleep.answers",
@@ -876,7 +829,7 @@
         "weekly_views": 0,
         "discovery_sources": [
           {
-            "label": "Sleep Consultant (@babysleep.answers) - Instagram",
+            "label": "M. Andrea de la Torre | Sleep Consultant (@babysle",
             "url": "https://www.instagram.com/babysleep.answers/?hl=en",
             "via": "Google search"
           }
@@ -899,6 +852,27 @@
           {
             "label": "Sleep Consultant (@just_chill_mama) - Rosey Davids",
             "url": "https://www.instagram.com/just_chill_mama/?hl=en",
+            "via": "Google search"
+          }
+        ],
+        "data_known": false,
+        "discovery_score": 0
+      },
+      {
+        "handle": "riniegupta",
+        "name": "@riniegupta",
+        "market": "local",
+        "followers": 0,
+        "growth_30d": 0,
+        "grade": "\u2014",
+        "instagram_url": "https://www.instagram.com/riniegupta/",
+        "socialblade_url": "",
+        "website_url": "",
+        "weekly_views": 0,
+        "discovery_sources": [
+          {
+            "label": "Rinie Gupta | Newborn, Baby & Toddler Sleep Consul",
+            "url": "https://www.instagram.com/riniegupta/?hl=en",
             "via": "Google search"
           }
         ],
@@ -927,20 +901,20 @@
         "discovery_score": 0
       },
       {
-        "handle": "sleepbysteph",
-        "name": "@sleepbysteph",
+        "handle": "the.peaceful.sleeper",
+        "name": "@the.peaceful.sleeper",
         "market": "local",
         "followers": 0,
         "growth_30d": 0,
         "grade": "\u2014",
-        "instagram_url": "https://www.instagram.com/sleepbysteph/",
+        "instagram_url": "https://www.instagram.com/the.peaceful.sleeper/",
         "socialblade_url": "",
         "website_url": "",
         "weekly_views": 0,
         "discovery_sources": [
           {
-            "label": "Baby & Child Sleep Consultant Australia (@sleepbys",
-            "url": "https://www.instagram.com/sleepbysteph/?hl=en",
+            "label": "The Peaceful Sleeper",
+            "url": "https://www.instagram.com/the.peaceful.sleeper/?hl=en",
             "via": "Google search"
           }
         ],
@@ -990,6 +964,27 @@
         "discovery_score": 0
       },
       {
+        "handle": "sleepbysteph",
+        "name": "@sleepbysteph",
+        "market": "local",
+        "followers": 0,
+        "growth_30d": 0,
+        "grade": "\u2014",
+        "instagram_url": "https://www.instagram.com/sleepbysteph/",
+        "socialblade_url": "",
+        "website_url": "",
+        "weekly_views": 0,
+        "discovery_sources": [
+          {
+            "label": "Baby & Child Sleep Consultant Australia (@sleepbys",
+            "url": "https://www.instagram.com/sleepbysteph/?hl=en",
+            "via": "Google search"
+          }
+        ],
+        "data_known": false,
+        "discovery_score": 0
+      },
+      {
         "handle": "babysleeptrainer",
         "name": "@babysleeptrainer",
         "market": "local",
@@ -1011,7 +1006,7 @@
         "discovery_score": 0
       }
     ],
-    "discovered_at": "2026-11-16T01:49:01.607348",
+    "discovered_at": "2026-11-23T02:28:53.767599",
     "total_checked": 20,
     "benchmarks_last_updated": "2026-06-29"
   },
