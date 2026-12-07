@@ -1,0 +1,1026 @@
+{
+  "meta": {
+    "run_date": "2026-12-07T03:15:07.308706",
+    "week_label": "Dec 07\u201313, 2026",
+    "brand": "My Beloved Sleep",
+    "brand_url": "https://www.mybelovedsleep.com",
+    "version": "4.0-free",
+    "stack": "Playwright + Serper.dev + Gemini 2.0 Flash + YouTube Data API"
+  },
+  "summary": {
+    "total_collected": 73,
+    "viral_hits": 10,
+    "active_sources": [
+      "Blog",
+      "Trending search",
+      "YouTube"
+    ],
+    "inactive_sources": [
+      "Instagram",
+      "TikTok",
+      "Pinterest"
+    ],
+    "source_counts": {
+      "instagram": 0,
+      "tiktok": 0,
+      "pinterest": 0,
+      "blog": 40,
+      "trending": 18,
+      "youtube": 15
+    },
+    "cost_this_run": "$0.00"
+  },
+  "reliability": {
+    "run_date": "2026-12-07T03:15:07.308706",
+    "calls_total": 4,
+    "calls_success": 4,
+    "calls_fallback": 0,
+    "fallback_rate": "0%",
+    "run_complete": true,
+    "details": [
+      {
+        "label": "Blog template",
+        "result": "success",
+        "attempts": 1,
+        "errors": [],
+        "timestamp": "2026-12-07T03:17:47.801234"
+      },
+      {
+        "label": "IG carousel",
+        "result": "success",
+        "attempts": 1,
+        "errors": [],
+        "timestamp": "2026-12-07T03:18:10.741054"
+      },
+      {
+        "label": "Reel script",
+        "result": "success",
+        "attempts": 1,
+        "errors": [],
+        "timestamp": "2026-12-07T03:18:33.092950"
+      },
+      {
+        "label": "Gap analysis",
+        "result": "success",
+        "attempts": 1,
+        "errors": [],
+        "timestamp": "2026-12-07T03:18:55.677851"
+      }
+    ]
+  },
+  "viral_posts": [
+    {
+      "source": "youtube",
+      "id": "Phr5Pi2PYJs",
+      "title": "Every Mom Deserves This Comfort! \u2764 #sleep #baby #gift #cozy #newborn #mom #pregnancy",
+      "url": "https://www.youtube.com/watch?v=Phr5Pi2PYJs",
+      "author": "SkyHug",
+      "description": "",
+      "views": 5498880,
+      "likes": 15169,
+      "saves": 0,
+      "comments": 28,
+      "published_at": "2026-11-25T06:15:21Z",
+      "engagement_summary": "5.5M views \u00b7 15K likes \u00b7 28 comments",
+      "viral_score": 2644933.32,
+      "rank": 1
+    },
+    {
+      "source": "youtube",
+      "id": "7vQ4upn1g7U",
+      "title": "\u090f \u092d\u0941\u0906 \u092e\u0947\u0930\u0940 \u0926\u093e\u0926\u0940 \u0915\u0940 \u092c\u0947\u091f\u0940 \ud83d\ude01\ud83d\ude01| Part 03  | Aimaan Vlogs #shorts #shortvideo #shortsfeed #funny #family",
+      "url": "https://www.youtube.com/watch?v=7vQ4upn1g7U",
+      "author": "Aimaan Vlogs",
+      "description": "\u090f \u092d\u0941\u0906 \u092e\u0947\u0930\u0940 \u0926\u093e\u0926\u0940 \u0915\u0940 \u092c\u0947\u091f\u0940 | Part 03 | Aimaan Vlogs #shorts #shortvideo #shortsfeed #funny #family Like ...",
+      "views": 2319979,
+      "likes": 17859,
+      "saves": 0,
+      "comments": 78,
+      "published_at": "2026-11-10T12:57:55Z",
+      "engagement_summary": "2.3M views \u00b7 18K likes \u00b7 78 comments",
+      "viral_score": 1120047.24,
+      "rank": 2
+    },
+    {
+      "source": "youtube",
+      "id": "EDtyPv_6MQI",
+      "title": "might be my biggest mom flex? And probably my only mom flex\ud83d\ude06 . #toddlers #toddler #sleeptraining",
+      "url": "https://www.youtube.com/watch?v=EDtyPv_6MQI",
+      "author": "Tara official ",
+      "description": "",
+      "views": 1099970,
+      "likes": 18877,
+      "saves": 0,
+      "comments": 1253,
+      "published_at": "2026-11-10T16:05:05Z",
+      "engagement_summary": "1.1M views \u00b7 19K likes \u00b7 1K comments",
+      "viral_score": 535232.4,
+      "rank": 3
+    },
+    {
+      "source": "youtube",
+      "id": "WRcVXUEhoVI",
+      "title": "Hush Little Baby | Magical Nursery Lullaby",
+      "url": "https://www.youtube.com/watch?v=WRcVXUEhoVI",
+      "author": "Kidz Wonder Lullabies",
+      "description": "A gentle retelling of the classic Hush Little Baby lullaby, where a mother comforts her little one and fills the nursery with wonder.",
+      "views": 1106760,
+      "likes": 1052,
+      "saves": 0,
+      "comments": 0,
+      "published_at": "2026-11-09T16:30:05Z",
+      "engagement_summary": "1.1M views \u00b7 1K likes",
+      "viral_score": 531623.52,
+      "rank": 4
+    },
+    {
+      "source": "youtube",
+      "id": "oIO-XVNROuE",
+      "title": "Surviving a Night with a Newborn!",
+      "url": "https://www.youtube.com/watch?v=oIO-XVNROuE",
+      "author": "Britt and Drew",
+      "description": "Black Friday Sale \u2013 Up to 30% Off Select Mattresses! Shop the sale here: https://helixsleep.com/brittanddrew, Upgrade your sleep ...",
+      "views": 1073721,
+      "likes": 7431,
+      "saves": 0,
+      "comments": 391,
+      "published_at": "2026-11-22T16:55:20Z",
+      "engagement_summary": "1.1M views \u00b7 7K likes \u00b7 391 comments",
+      "viral_score": 518202.0,
+      "rank": 5
+    },
+    {
+      "source": "youtube",
+      "id": "gjE3XChTWLY",
+      "title": "Should You Wake Your Baby Every 2\u20133 Hours to Feed? \ud83d\udc76",
+      "url": "https://www.youtube.com/watch?v=gjE3XChTWLY",
+      "author": "Ekami Childcare",
+      "description": "Should you wake your newborn every 2\u20133 hours for feeding, even when they are sleeping peacefully? The answer depends on ...",
+      "views": 1063414,
+      "likes": 18165,
+      "saves": 0,
+      "comments": 76,
+      "published_at": "2026-11-11T13:17:33Z",
+      "engagement_summary": "1.1M views \u00b7 18K likes \u00b7 76 comments",
+      "viral_score": 517005.48,
+      "rank": 6
+    },
+    {
+      "source": "youtube",
+      "id": "XdR_NAJGa8U",
+      "title": "Trying to Put My Newborn to Sleep\ud83d\ude02",
+      "url": "https://www.youtube.com/watch?v=XdR_NAJGa8U",
+      "author": "Kimono Mom",
+      "description": "",
+      "views": 1037775,
+      "likes": 32750,
+      "saves": 0,
+      "comments": 950,
+      "published_at": "2026-11-23T20:06:29Z",
+      "engagement_summary": "1.0M views \u00b7 33K likes \u00b7 950 comments",
+      "viral_score": 510264.0,
+      "rank": 7
+    },
+    {
+      "source": "youtube",
+      "id": "HijGCZH6VlI",
+      "title": "Postpartum gym night with my baby \ud83e\udd0e #workout #postpartum #gym #baby",
+      "url": "https://www.youtube.com/watch?v=HijGCZH6VlI",
+      "author": "Angela Holm ",
+      "description": "",
+      "views": 708025,
+      "likes": 15446,
+      "saves": 0,
+      "comments": 539,
+      "published_at": "2026-11-29T00:00:07Z",
+      "engagement_summary": "708K views \u00b7 15K likes \u00b7 539 comments",
+      "viral_score": 345606.6,
+      "rank": 8
+    },
+    {
+      "source": "youtube",
+      "id": "1l2ZLyE882U",
+      "title": "\u090f\u0915 \u092e\u0947\u0930\u0940 \u092c\u0939\u0928 \u0939\u0948 \u0909\u0938\u0915\u0947 \u092d\u093e\u0935 \u092c\u0922\u093c\u0924\u0947 \u091c\u093e\u0930\u0947 \u0939\u0948 \u0926\u093f\u0928 \u092a\u0947 \u0926\u093f\u0928 \ud83e\udd28 | Aimaan Vlogs #funnyvideo #shortsfeed #shorts",
+      "url": "https://www.youtube.com/watch?v=1l2ZLyE882U",
+      "author": "Aimaan Vlogs",
+      "description": "\u090f\u0915 \u092e\u0947\u0930\u0940 \u092c\u0939\u0928 \u0939\u0948 \u0909\u0938\u0915\u0947 \u092d\u093e\u0935 \u092c\u0922\u093c\u0924\u0947 \u091c\u093e\u0930\u0947 \u0939\u0948 \u0926\u093f\u0928 \u092a\u0947 \u0926\u093f\u0928 | Aimaan Vlogs #funnyvideo ...",
+      "views": 653085,
+      "likes": 6299,
+      "saves": 0,
+      "comments": 180,
+      "published_at": "2026-11-19T04:47:27Z",
+      "engagement_summary": "653K views \u00b7 6K likes \u00b7 180 comments",
+      "viral_score": 315813.24,
+      "rank": 9
+    },
+    {
+      "source": "youtube",
+      "id": "dzsZgfKfYnk",
+      "title": "Night routine with my baby #moms #momlife #motherhood #baby #babies #family #parents",
+      "url": "https://www.youtube.com/watch?v=dzsZgfKfYnk",
+      "author": "Krystianatiana",
+      "description": "",
+      "views": 613732,
+      "likes": 11326,
+      "saves": 0,
+      "comments": 72,
+      "published_at": "2026-12-03T00:33:45Z",
+      "engagement_summary": "614K views \u00b7 11K likes \u00b7 72 comments",
+      "viral_score": 298694.64,
+      "rank": 10
+    }
+  ],
+  "youtube_videos": [
+    {
+      "source": "youtube",
+      "id": "Phr5Pi2PYJs",
+      "title": "Every Mom Deserves This Comfort! \u2764 #sleep #baby #gift #cozy #newborn #mom #pregnancy",
+      "url": "https://www.youtube.com/watch?v=Phr5Pi2PYJs",
+      "author": "SkyHug",
+      "description": "",
+      "views": 5498880,
+      "likes": 15169,
+      "saves": 0,
+      "comments": 28,
+      "published_at": "2026-11-25T06:15:21Z",
+      "engagement_summary": "5.5M views \u00b7 15K likes \u00b7 28 comments",
+      "viral_score": 2644933.32,
+      "rank": 1
+    },
+    {
+      "source": "youtube",
+      "id": "7vQ4upn1g7U",
+      "title": "\u090f \u092d\u0941\u0906 \u092e\u0947\u0930\u0940 \u0926\u093e\u0926\u0940 \u0915\u0940 \u092c\u0947\u091f\u0940 \ud83d\ude01\ud83d\ude01| Part 03  | Aimaan Vlogs #shorts #shortvideo #shortsfeed #funny #family",
+      "url": "https://www.youtube.com/watch?v=7vQ4upn1g7U",
+      "author": "Aimaan Vlogs",
+      "description": "\u090f \u092d\u0941\u0906 \u092e\u0947\u0930\u0940 \u0926\u093e\u0926\u0940 \u0915\u0940 \u092c\u0947\u091f\u0940 | Part 03 | Aimaan Vlogs #shorts #shortvideo #shortsfeed #funny #family Like ...",
+      "views": 2319979,
+      "likes": 17859,
+      "saves": 0,
+      "comments": 78,
+      "published_at": "2026-11-10T12:57:55Z",
+      "engagement_summary": "2.3M views \u00b7 18K likes \u00b7 78 comments",
+      "viral_score": 1120047.24,
+      "rank": 2
+    },
+    {
+      "source": "youtube",
+      "id": "WRcVXUEhoVI",
+      "title": "Hush Little Baby | Magical Nursery Lullaby",
+      "url": "https://www.youtube.com/watch?v=WRcVXUEhoVI",
+      "author": "Kidz Wonder Lullabies",
+      "description": "A gentle retelling of the classic Hush Little Baby lullaby, where a mother comforts her little one and fills the nursery with wonder.",
+      "views": 1106760,
+      "likes": 1052,
+      "saves": 0,
+      "comments": 0,
+      "published_at": "2026-11-09T16:30:05Z",
+      "engagement_summary": "1.1M views \u00b7 1K likes",
+      "viral_score": 531623.52,
+      "rank": 4
+    },
+    {
+      "source": "youtube",
+      "id": "EDtyPv_6MQI",
+      "title": "might be my biggest mom flex? And probably my only mom flex\ud83d\ude06 . #toddlers #toddler #sleeptraining",
+      "url": "https://www.youtube.com/watch?v=EDtyPv_6MQI",
+      "author": "Tara official ",
+      "description": "",
+      "views": 1099970,
+      "likes": 18877,
+      "saves": 0,
+      "comments": 1253,
+      "published_at": "2026-11-10T16:05:05Z",
+      "engagement_summary": "1.1M views \u00b7 19K likes \u00b7 1K comments",
+      "viral_score": 535232.4,
+      "rank": 3
+    },
+    {
+      "source": "youtube",
+      "id": "oIO-XVNROuE",
+      "title": "Surviving a Night with a Newborn!",
+      "url": "https://www.youtube.com/watch?v=oIO-XVNROuE",
+      "author": "Britt and Drew",
+      "description": "Black Friday Sale \u2013 Up to 30% Off Select Mattresses! Shop the sale here: https://helixsleep.com/brittanddrew, Upgrade your sleep ...",
+      "views": 1073721,
+      "likes": 7431,
+      "saves": 0,
+      "comments": 391,
+      "published_at": "2026-11-22T16:55:20Z",
+      "engagement_summary": "1.1M views \u00b7 7K likes \u00b7 391 comments",
+      "viral_score": 518202.0,
+      "rank": 5
+    },
+    {
+      "source": "youtube",
+      "id": "gjE3XChTWLY",
+      "title": "Should You Wake Your Baby Every 2\u20133 Hours to Feed? \ud83d\udc76",
+      "url": "https://www.youtube.com/watch?v=gjE3XChTWLY",
+      "author": "Ekami Childcare",
+      "description": "Should you wake your newborn every 2\u20133 hours for feeding, even when they are sleeping peacefully? The answer depends on ...",
+      "views": 1063414,
+      "likes": 18165,
+      "saves": 0,
+      "comments": 76,
+      "published_at": "2026-11-11T13:17:33Z",
+      "engagement_summary": "1.1M views \u00b7 18K likes \u00b7 76 comments",
+      "viral_score": 517005.48,
+      "rank": 6
+    },
+    {
+      "source": "youtube",
+      "id": "XdR_NAJGa8U",
+      "title": "Trying to Put My Newborn to Sleep\ud83d\ude02",
+      "url": "https://www.youtube.com/watch?v=XdR_NAJGa8U",
+      "author": "Kimono Mom",
+      "description": "",
+      "views": 1037775,
+      "likes": 32750,
+      "saves": 0,
+      "comments": 950,
+      "published_at": "2026-11-23T20:06:29Z",
+      "engagement_summary": "1.0M views \u00b7 33K likes \u00b7 950 comments",
+      "viral_score": 510264.0,
+      "rank": 7
+    },
+    {
+      "source": "youtube",
+      "id": "HijGCZH6VlI",
+      "title": "Postpartum gym night with my baby \ud83e\udd0e #workout #postpartum #gym #baby",
+      "url": "https://www.youtube.com/watch?v=HijGCZH6VlI",
+      "author": "Angela Holm ",
+      "description": "",
+      "views": 708025,
+      "likes": 15446,
+      "saves": 0,
+      "comments": 539,
+      "published_at": "2026-11-29T00:00:07Z",
+      "engagement_summary": "708K views \u00b7 15K likes \u00b7 539 comments",
+      "viral_score": 345606.6,
+      "rank": 8
+    },
+    {
+      "source": "youtube",
+      "id": "1l2ZLyE882U",
+      "title": "\u090f\u0915 \u092e\u0947\u0930\u0940 \u092c\u0939\u0928 \u0939\u0948 \u0909\u0938\u0915\u0947 \u092d\u093e\u0935 \u092c\u0922\u093c\u0924\u0947 \u091c\u093e\u0930\u0947 \u0939\u0948 \u0926\u093f\u0928 \u092a\u0947 \u0926\u093f\u0928 \ud83e\udd28 | Aimaan Vlogs #funnyvideo #shortsfeed #shorts",
+      "url": "https://www.youtube.com/watch?v=1l2ZLyE882U",
+      "author": "Aimaan Vlogs",
+      "description": "\u090f\u0915 \u092e\u0947\u0930\u0940 \u092c\u0939\u0928 \u0939\u0948 \u0909\u0938\u0915\u0947 \u092d\u093e\u0935 \u092c\u0922\u093c\u0924\u0947 \u091c\u093e\u0930\u0947 \u0939\u0948 \u0926\u093f\u0928 \u092a\u0947 \u0926\u093f\u0928 | Aimaan Vlogs #funnyvideo ...",
+      "views": 653085,
+      "likes": 6299,
+      "saves": 0,
+      "comments": 180,
+      "published_at": "2026-11-19T04:47:27Z",
+      "engagement_summary": "653K views \u00b7 6K likes \u00b7 180 comments",
+      "viral_score": 315813.24,
+      "rank": 9
+    },
+    {
+      "source": "youtube",
+      "id": "dzsZgfKfYnk",
+      "title": "Night routine with my baby #moms #momlife #motherhood #baby #babies #family #parents",
+      "url": "https://www.youtube.com/watch?v=dzsZgfKfYnk",
+      "author": "Krystianatiana",
+      "description": "",
+      "views": 613732,
+      "likes": 11326,
+      "saves": 0,
+      "comments": 72,
+      "published_at": "2026-12-03T00:33:45Z",
+      "engagement_summary": "614K views \u00b7 11K likes \u00b7 72 comments",
+      "viral_score": 298694.64,
+      "rank": 10
+    }
+  ],
+  "content": {
+    "top_post_meta": {
+      "title": "Every Mom Deserves This Comfort! \u2764 #sleep #baby #gift #cozy #newborn #mom #pregnancy",
+      "source": "youtube",
+      "engagement": "5.5M views \u00b7 15K likes \u00b7 28 comments",
+      "viral_score": 2644933.32,
+      "url": "https://www.youtube.com/watch?v=Phr5Pi2PYJs"
+    },
+    "blog": "Here's a blog post template for My Beloved Sleep, designed to resonate with your target audience and align with your brand voice:\n\n---\n\n**1. SEO Title:**\n\nUnlock Peaceful Nights: Baby Sleep Comfort & Singapore Parent Solutions\n\n**2. Meta Description:**\n\nExhausted Singapore parents, find comfort & science-backed solutions for your baby's sleep. Discover how My Beloved Sleep can help.\n\n**3. Intro Hook:**\n\nOh, mama. We see you. The endless nights, the whispered worries, the sheer exhaustion that can feel like a heavy blanket you can\u2019t shake off. In the whirlwind of new parenthood, especially here in bustling Singapore, the dream of peaceful sleep for both you and your little one can feel impossibly far away. You\u2019re doing an incredible job, and it\u2019s completely natural to feel overwhelmed when sleep becomes a challenge.\n\nThis week, a viral video touched on something so fundamental: the universal desire for comfort, for that feeling of safety and ease, especially for our precious newborns. It reminded us that at the heart of every sleep struggle is a parent yearning for their baby to be well-rested and happy, and for themselves to find a moment of respite. We understand that yearning deeply, and we're here to offer not just empathy, but also practical, evidence-based guidance to help you navigate these precious early months.\n\n**4. H2 Section Headings with 1-Sentence Descriptions:**\n\n*   **Understanding Your Newborn's Sleep Needs: More Than Just Naps**\n    This section will gently explore the unique biological sleep patterns of newborns and why they differ from older babies.\n\n*   **Creating a Haven of Comfort: The Science Behind a Soothing Sleep Environment**\n    We'll delve into the sensory elements that contribute to a secure and restful sleep space for your little one.\n\n*   **The Power of Routine: Building Predictability for a Settled Baby**\n    Discover how establishing gentle, consistent routines can signal to your baby that it\u2019s time to wind down and sleep.\n\n*   **When to Seek Support: Recognizing the Signs You Don't Have to Go It Alone**\n    This section offers reassurance that seeking professional help is a sign of strength, not weakness.\n\n*   **Your Journey to Restful Nights: Practical Steps for Singaporean Families**\n    We\u2019ll provide actionable advice tailored to the realities and resources available to parents in Singapore.\n\n**5. Call to Action:**\n\nFeeling overwhelmed by baby sleep? You don't have to navigate this journey alone. Let's explore how we can bring more peace and rest to your family. **Book your free 15-minute discovery call with My Beloved Sleep today at mybelovedsleep.com.** We're here to support you.\n\n---",
+    "instagram_carousel": "Here's a 5-slide Instagram carousel for My Beloved Sleep, designed to resonate with exhausted Singaporean parents:\n\n## Instagram Carousel Content:\n\n---\n\n**Slide 1**\n\n*   **Headline:** Sleep is a Mom's Ultimate Gift\n*   **Body:** You're amazing, Mama. You deserve rest too.\n    Let us help you find it.\n*   **Visual Direction:** A serene, soft-focus image of a mother gently holding her sleeping newborn, bathed in warm, natural light. Focus on her peaceful expression.\n\n---\n\n**Slide 2**\n\n*   **Headline:** Your Sleep Matters, Mama\n*   **Body:** It's not selfish to prioritize your well-being.\n    Well-rested moms are happier, healthier moms.\n*   **Visual Direction:** A split image. One side shows a slightly frazzled but loving mom looking at her baby. The other side shows the same mom looking refreshed and smiling, perhaps enjoying a cup of tea.\n\n---\n\n**Slide 3**\n\n*   **Headline:** Science-Backed Sleep Solutions\n*   **Body:** We use evidence-based strategies for gentle sleep.\n    No cry-it-out, just loving guidance.\n*   **Visual Direction:** A clean, modern graphic incorporating subtle icons representing science (e.g., a subtle DNA strand, a gentle wave pattern) and sleep (e.g., a crescent moon, soft stars). Keep it reassuring and uncluttered.\n\n---\n\n**Slide 4**\n\n*   **Headline:** Reclaim Your Peace & Energy\n*   **Body:** Imagine waking up feeling refreshed and ready.\n    We guide you to make it a reality.\n*   **Visual Direction:** A bright, airy image of a mother enjoying a quiet moment to herself \u2013 perhaps reading a book or looking out a window with a gentle smile \u2013 while her baby sleeps peacefully nearby.\n\n---\n\n**Slide 5**\n\n*   **Headline:** Your Sleep Journey Starts Here\n*   **Body:** Let's chat about your unique needs.\n    Book a free discovery call today.\n*   **Visual Direction:** A warm, inviting image of the My Beloved Sleep logo or a friendly photo of one of their consultants, perhaps with a subtle background of a cozy nursery. Include a clear \"Book Free Call\" button graphic.\n\n---\n\n## Instagram Caption:\n\n---\n\n**Hook:** Every mom deserves this comfort! \u2764 Feeling like you're running on empty? We see you, Mama, and we know how precious a good night's sleep can be. It's not a luxury, it's a necessity for you *and* your little one.\n\n**Value:** At My Beloved Sleep, we understand the unique challenges of parenting in Southeast Asia. Our certified consultants offer warm, empathetic, and science-backed guidance to help your family achieve",
+    "reel_script": "Here's a 60-second Reel script for My Beloved Sleep, designed to resonate with tired Singaporean parents:\n\n**Reel Script: Every Mom Deserves This Comfort! \u2764**\n\n**(0-3 seconds - Hook)**\n\n*   **Spoken:** \"Mama, are you feeling it too?\"\n*   **[Visual]:** Close-up shot of a tired but loving mom cradling her baby, a gentle smile on her face. Soft, warm lighting.\n\n**(4-15 seconds - Problem)**\n\n*   **Spoken:** \"The late nights, the early mornings, the constant needs... you're doing an incredible job, but it's *exhausting*.\"\n*   **[Visual]:** Quick cuts showing relatable moments: a baby stirring in a bassinet, a mom rocking her baby, a coffee cup on a bedside table. The visuals should convey a sense of gentle weariness, not despair.\n*   **On-screen text:** \"Sleep deprivation is REAL.\"\n\n**(16-35 seconds - Insight)**\n\n*   **Spoken:** \"We know that as a new mom, your world revolves around your little one. But what if we told you that prioritizing *your* comfort isn't selfish? It's essential.\"\n*   **[Visual]:** Transition to a slightly brighter, more serene visual. Perhaps a shot of a cozy nursery setup with soft blankets and gentle lighting. Introduce a calming visual element like a soft, plush baby blanket or a comfortable nursing pillow.\n*   **On-screen text:** \"Your comfort = Baby's well-being.\"\n\n**(36-50 seconds - Solution)**\n\n*   **Spoken:** \"Imagine a moment of pure peace. A soft embrace for you, just like the one you give your baby. This is about creating a haven of comfort, a little sanctuary where you can recharge, even for a few precious minutes.\"\n*   **[Visual]:** Focus on a beautifully presented, high-quality baby blanket or a luxurious nursing pillow. Show a mom gently wrapping herself in a soft throw while her baby sleeps soundly nearby. The visual should evoke warmth and security.\n*   **On-screen text:** \"Discover the gift of comfort.\"\n\n**(51-60 seconds - CTA)**\n\n*   **Spoken:** \"Because every mom deserves to feel this cherished,",
+    "thumbnail_spec": {
+      "blog_og": {
+        "size": "1200x628px",
+        "style": "Navy background, cream headline, MBS logo, moon icon"
+      },
+      "instagram_feed": {
+        "size": "1080x1080px",
+        "style": "Slide 1 of carousel, large headline, brand colours"
+      },
+      "pinterest": {
+        "size": "1000x1500px",
+        "style": "Tall format, headline top, URL watermark bottom"
+      }
+    },
+    "reliability": {
+      "calls_total": 3,
+      "calls_success": 3,
+      "calls_fallback": 0,
+      "fallback_rate": "0%",
+      "details": [
+        {
+          "label": "Blog template",
+          "result": "success",
+          "attempts": 1,
+          "errors": [],
+          "timestamp": "2026-12-07T03:17:47.801234"
+        },
+        {
+          "label": "IG carousel",
+          "result": "success",
+          "attempts": 1,
+          "errors": [],
+          "timestamp": "2026-12-07T03:18:10.741054"
+        },
+        {
+          "label": "Reel script",
+          "result": "success",
+          "attempts": 1,
+          "errors": [],
+          "timestamp": "2026-12-07T03:18:33.092950"
+        }
+      ]
+    }
+  },
+  "gaps": [
+    {
+      "priority": "high",
+      "title": "Consistent, Engaging Social Media Content Strategy",
+      "why": "Competitors with active posting schedules demonstrate a stronger presence and engagement. My Beloved Sleep is currently lacking this consistent output, missing opportunities to connect with potential clients.",
+      "action": "1. Plan a week's worth of content themes and post ideas. 2. Schedule at least 3-5 posts per week across relevant platforms.",
+      "effort": "2-3 hours",
+      "impact": "quick win"
+    },
+    {
+      "priority": "high",
+      "title": "Leveraging Instagram Reels for Broader Reach",
+      "why": "Short-form video content like Reels is highly discoverable and engaging on platforms like Instagram. The absence of this content type limits My Beloved Sleep's ability to reach new audiences.",
+      "action": "1. Identify 2-3 common sleep challenges to address in short videos. 2. Create and publish at least one Reel per week.",
+      "effort": "2-3 hours",
+      "impact": "medium term"
+    },
+    {
+      "priority": "medium",
+      "title": "Building a Community Through Interactive Content",
+      "why": "Competitors likely foster community through Q&As, polls, and live sessions, encouraging direct interaction. My Beloved Sleep needs to implement similar tactics to build loyalty and trust.",
+      "action": "1. Schedule a weekly Instagram Story poll or Q&A session. 2. Respond to all comments and DMs within 24 hours.",
+      "effort": "30 min",
+      "impact": "medium term"
+    },
+    {
+      "priority": "medium",
+      "title": "Showcasing Client Success Stories and Testimonials",
+      "why": "Social proof is a powerful marketing tool; competitors likely highlight satisfied clients. This builds credibility and encourages new clients to trust My Beloved Sleep's services.",
+      "action": "1. Reach out to 2-3 past clients for testimonials. 2. Create visually appealing posts or Stories featuring these testimonials.",
+      "effort": "2-3 hours",
+      "impact": "medium term"
+    },
+    {
+      "priority": "low",
+      "title": "Developing a Unique Brand Voice and Personality",
+      "why": "A distinct voice helps My Beloved Sleep stand out from a crowded market. Competitors with established voices create a more memorable and relatable brand experience.",
+      "action": "1. Define 3-5 keywords that describe the brand's personality. 2. Ensure all future content reflects this defined voice.",
+      "effort": "1 day",
+      "impact": "long term"
+    },
+    {
+      "priority": "low",
+      "title": "Strategic Use of Relevant Hashtags",
+      "why": "Effective hashtag usage increases content discoverability. Competitors likely employ a mix of broad and niche hashtags to reach their target audience.",
+      "action": "1. Research 15-20 relevant and trending hashtags. 2. Consistently use a curated selection of these hashtags on all posts.",
+      "effort": "30 min",
+      "impact": "quick win"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "@takingcarababies",
+      "url": "",
+      "weekly_views": 5000,
+      "pages_scraped": 0,
+      "recent_titles": [],
+      "error": null
+    },
+    {
+      "name": "@popular",
+      "url": "",
+      "weekly_views": 5000,
+      "pages_scraped": 0,
+      "recent_titles": [],
+      "error": null
+    },
+    {
+      "name": "@the.peaceful.sleeper",
+      "url": "",
+      "weekly_views": 5000,
+      "pages_scraped": 0,
+      "recent_titles": [],
+      "error": null
+    },
+    {
+      "name": "@sleepybubba.sg",
+      "url": "",
+      "weekly_views": 5000,
+      "pages_scraped": 0,
+      "recent_titles": [],
+      "error": null
+    },
+    {
+      "name": "@restedmumhappybub",
+      "url": "",
+      "weekly_views": 5000,
+      "pages_scraped": 0,
+      "recent_titles": [],
+      "error": null
+    },
+    {
+      "name": "@riniegupta",
+      "url": "",
+      "weekly_views": 5000,
+      "pages_scraped": 0,
+      "recent_titles": [],
+      "error": null
+    },
+    {
+      "name": "@babysleepteam",
+      "url": "",
+      "weekly_views": 5000,
+      "pages_scraped": 0,
+      "recent_titles": [],
+      "error": null
+    },
+    {
+      "name": "@momuninterrupted",
+      "url": "",
+      "weekly_views": 5000,
+      "pages_scraped": 0,
+      "recent_titles": [],
+      "error": null
+    },
+    {
+      "name": "@mind_body_sleep",
+      "url": "",
+      "weekly_views": 5000,
+      "pages_scraped": 0,
+      "recent_titles": [],
+      "error": null
+    },
+    {
+      "name": "@sgsupernanny",
+      "url": "",
+      "weekly_views": 5000,
+      "pages_scraped": 0,
+      "recent_titles": [],
+      "error": null
+    }
+  ],
+  "competitor_discovery": {
+    "local": [
+      {
+        "handle": "takingcarababies",
+        "name": "@takingcarababies",
+        "market": "local",
+        "followers": 1900000,
+        "growth_30d": 0,
+        "grade": "A",
+        "instagram_url": "https://www.instagram.com/takingcarababies/",
+        "socialblade_url": "",
+        "website_url": "",
+        "weekly_views": 190000,
+        "discovery_sources": [
+          {
+            "label": "Taking Cara Babies: Baby and Toddler Sleep Expert ",
+            "url": "https://www.instagram.com/takingcarababies/?hl=en",
+            "via": "Google search"
+          }
+        ],
+        "data_known": true,
+        "discovery_score": 1900000
+      },
+      {
+        "handle": "popular",
+        "name": "@popular",
+        "market": "local",
+        "followers": 0,
+        "growth_30d": 0,
+        "grade": "\u2014",
+        "instagram_url": "https://www.instagram.com/popular/",
+        "socialblade_url": "",
+        "website_url": "",
+        "weekly_views": 0,
+        "discovery_sources": [
+          {
+            "label": "Baby Sleep Consultant Singapore",
+            "url": "https://www.instagram.com/popular/baby-sleep-consultant-singapore/",
+            "via": "Google search"
+          }
+        ],
+        "data_known": false,
+        "discovery_score": 0
+      },
+      {
+        "handle": "the.peaceful.sleeper",
+        "name": "@the.peaceful.sleeper",
+        "market": "local",
+        "followers": 0,
+        "growth_30d": 0,
+        "grade": "\u2014",
+        "instagram_url": "https://www.instagram.com/the.peaceful.sleeper/",
+        "socialblade_url": "",
+        "website_url": "",
+        "weekly_views": 0,
+        "discovery_sources": [
+          {
+            "label": "Chrissy Lawler, MS, LMFT, Certified Pediatric Slee",
+            "url": "https://www.instagram.com/the.peaceful.sleeper/?hl=en",
+            "via": "Google search"
+          }
+        ],
+        "data_known": false,
+        "discovery_score": 0
+      },
+      {
+        "handle": "sleepybubba.sg",
+        "name": "@sleepybubba.sg",
+        "market": "local",
+        "followers": 0,
+        "growth_30d": 0,
+        "grade": "\u2014",
+        "instagram_url": "https://www.instagram.com/sleepybubba.sg/",
+        "socialblade_url": "",
+        "website_url": "",
+        "weekly_views": 0,
+        "discovery_sources": [
+          {
+            "label": "Sleepy Bubba | Baby & Toddler Sleep Coaching (@sle",
+            "url": "https://www.instagram.com/sleepybubba.sg/",
+            "via": "Google search"
+          }
+        ],
+        "data_known": false,
+        "discovery_score": 0
+      },
+      {
+        "handle": "restedmumhappybub",
+        "name": "@restedmumhappybub",
+        "market": "local",
+        "followers": 0,
+        "growth_30d": 0,
+        "grade": "\u2014",
+        "instagram_url": "https://www.instagram.com/restedmumhappybub/",
+        "socialblade_url": "",
+        "website_url": "",
+        "weekly_views": 0,
+        "discovery_sources": [
+          {
+            "label": "Han Ying | Baby & Toddler Sleep Consultant (SG) (@",
+            "url": "https://www.instagram.com/restedmumhappybub/",
+            "via": "Google search"
+          }
+        ],
+        "data_known": false,
+        "discovery_score": 0
+      }
+    ],
+    "global": [
+      {
+        "handle": "takingcarababies",
+        "name": "@takingcarababies",
+        "market": "global",
+        "followers": 1900000,
+        "growth_30d": 0,
+        "grade": "A",
+        "instagram_url": "https://www.instagram.com/takingcarababies/",
+        "socialblade_url": "",
+        "website_url": "",
+        "weekly_views": 190000,
+        "discovery_sources": [
+          {
+            "label": "Taking Cara Babies: Baby and Toddler Sleep Expert ",
+            "url": "https://www.instagram.com/takingcarababies/?hl=en",
+            "via": "Google search"
+          }
+        ],
+        "data_known": true,
+        "discovery_score": 1900000
+      },
+      {
+        "handle": "the.peaceful.sleeper",
+        "name": "@the.peaceful.sleeper",
+        "market": "global",
+        "followers": 0,
+        "growth_30d": 0,
+        "grade": "\u2014",
+        "instagram_url": "https://www.instagram.com/the.peaceful.sleeper/",
+        "socialblade_url": "",
+        "website_url": "",
+        "weekly_views": 0,
+        "discovery_sources": [
+          {
+            "label": "Chrissy Lawler, MS, LMFT, Certified Pediatric Slee",
+            "url": "https://www.instagram.com/the.peaceful.sleeper/?hl=en",
+            "via": "Google search"
+          }
+        ],
+        "data_known": false,
+        "discovery_score": 0
+      },
+      {
+        "handle": "arestfulnight",
+        "name": "@arestfulnight",
+        "market": "global",
+        "followers": 0,
+        "growth_30d": 0,
+        "grade": "\u2014",
+        "instagram_url": "https://www.instagram.com/arestfulnight/",
+        "socialblade_url": "",
+        "website_url": "",
+        "weekly_views": 0,
+        "discovery_sources": [
+          {
+            "label": "Meg O'Leary | Infant & Child Sleep Expert (@arestf",
+            "url": "https://www.instagram.com/arestfulnight/?hl=en",
+            "via": "Google search"
+          }
+        ],
+        "data_known": false,
+        "discovery_score": 0
+      },
+      {
+        "handle": "babysleep.answers",
+        "name": "@babysleep.answers",
+        "market": "global",
+        "followers": 0,
+        "growth_30d": 0,
+        "grade": "\u2014",
+        "instagram_url": "https://www.instagram.com/babysleep.answers/",
+        "socialblade_url": "",
+        "website_url": "",
+        "weekly_views": 0,
+        "discovery_sources": [
+          {
+            "label": "M. Andrea de la Torre | Sleep Consultant (@babysle",
+            "url": "https://www.instagram.com/babysleep.answers/?hl=en",
+            "via": "Google search"
+          }
+        ],
+        "data_known": false,
+        "discovery_score": 0
+      },
+      {
+        "handle": "sleep_likeababy",
+        "name": "@sleep_likeababy",
+        "market": "global",
+        "followers": 0,
+        "growth_30d": 0,
+        "grade": "\u2014",
+        "instagram_url": "https://www.instagram.com/sleep_likeababy/",
+        "socialblade_url": "",
+        "website_url": "",
+        "weekly_views": 0,
+        "discovery_sources": [
+          {
+            "label": "Jay - Sleep Like A Baby (@sleep_likeababy)",
+            "url": "https://www.instagram.com/sleep_likeababy/",
+            "via": "Google search"
+          }
+        ],
+        "data_known": false,
+        "discovery_score": 0
+      }
+    ],
+    "all": [
+      {
+        "handle": "takingcarababies",
+        "name": "@takingcarababies",
+        "market": "local",
+        "followers": 1900000,
+        "growth_30d": 0,
+        "grade": "A",
+        "instagram_url": "https://www.instagram.com/takingcarababies/",
+        "socialblade_url": "",
+        "website_url": "",
+        "weekly_views": 190000,
+        "discovery_sources": [
+          {
+            "label": "Taking Cara Babies: Baby and Toddler Sleep Expert ",
+            "url": "https://www.instagram.com/takingcarababies/?hl=en",
+            "via": "Google search"
+          }
+        ],
+        "data_known": true,
+        "discovery_score": 1900000
+      },
+      {
+        "handle": "popular",
+        "name": "@popular",
+        "market": "local",
+        "followers": 0,
+        "growth_30d": 0,
+        "grade": "\u2014",
+        "instagram_url": "https://www.instagram.com/popular/",
+        "socialblade_url": "",
+        "website_url": "",
+        "weekly_views": 0,
+        "discovery_sources": [
+          {
+            "label": "Baby Sleep Consultant Singapore",
+            "url": "https://www.instagram.com/popular/baby-sleep-consultant-singapore/",
+            "via": "Google search"
+          }
+        ],
+        "data_known": false,
+        "discovery_score": 0
+      },
+      {
+        "handle": "the.peaceful.sleeper",
+        "name": "@the.peaceful.sleeper",
+        "market": "local",
+        "followers": 0,
+        "growth_30d": 0,
+        "grade": "\u2014",
+        "instagram_url": "https://www.instagram.com/the.peaceful.sleeper/",
+        "socialblade_url": "",
+        "website_url": "",
+        "weekly_views": 0,
+        "discovery_sources": [
+          {
+            "label": "Chrissy Lawler, MS, LMFT, Certified Pediatric Slee",
+            "url": "https://www.instagram.com/the.peaceful.sleeper/?hl=en",
+            "via": "Google search"
+          }
+        ],
+        "data_known": false,
+        "discovery_score": 0
+      },
+      {
+        "handle": "sleepybubba.sg",
+        "name": "@sleepybubba.sg",
+        "market": "local",
+        "followers": 0,
+        "growth_30d": 0,
+        "grade": "\u2014",
+        "instagram_url": "https://www.instagram.com/sleepybubba.sg/",
+        "socialblade_url": "",
+        "website_url": "",
+        "weekly_views": 0,
+        "discovery_sources": [
+          {
+            "label": "Sleepy Bubba | Baby & Toddler Sleep Coaching (@sle",
+            "url": "https://www.instagram.com/sleepybubba.sg/",
+            "via": "Google search"
+          }
+        ],
+        "data_known": false,
+        "discovery_score": 0
+      },
+      {
+        "handle": "restedmumhappybub",
+        "name": "@restedmumhappybub",
+        "market": "local",
+        "followers": 0,
+        "growth_30d": 0,
+        "grade": "\u2014",
+        "instagram_url": "https://www.instagram.com/restedmumhappybub/",
+        "socialblade_url": "",
+        "website_url": "",
+        "weekly_views": 0,
+        "discovery_sources": [
+          {
+            "label": "Han Ying | Baby & Toddler Sleep Consultant (SG) (@",
+            "url": "https://www.instagram.com/restedmumhappybub/",
+            "via": "Google search"
+          }
+        ],
+        "data_known": false,
+        "discovery_score": 0
+      },
+      {
+        "handle": "riniegupta",
+        "name": "@riniegupta",
+        "market": "local",
+        "followers": 0,
+        "growth_30d": 0,
+        "grade": "\u2014",
+        "instagram_url": "https://www.instagram.com/riniegupta/",
+        "socialblade_url": "",
+        "website_url": "",
+        "weekly_views": 0,
+        "discovery_sources": [
+          {
+            "label": "Rinie Gupta | Newborn, Baby & Toddler Sleep Consul",
+            "url": "https://www.instagram.com/riniegupta/?hl=en",
+            "via": "Google search"
+          }
+        ],
+        "data_known": false,
+        "discovery_score": 0
+      },
+      {
+        "handle": "babysleepteam",
+        "name": "@babysleepteam",
+        "market": "local",
+        "followers": 0,
+        "growth_30d": 0,
+        "grade": "\u2014",
+        "instagram_url": "https://www.instagram.com/babysleepteam/",
+        "socialblade_url": "",
+        "website_url": "",
+        "weekly_views": 0,
+        "discovery_sources": [
+          {
+            "label": "Cat - Sleep Consultant (@babysleepteam) \u2022 Instagra",
+            "url": "https://www.instagram.com/babysleepteam/?hl=en",
+            "via": "Google search"
+          }
+        ],
+        "data_known": false,
+        "discovery_score": 0
+      },
+      {
+        "handle": "momuninterrupted",
+        "name": "@momuninterrupted",
+        "market": "local",
+        "followers": 0,
+        "growth_30d": 0,
+        "grade": "\u2014",
+        "instagram_url": "https://www.instagram.com/momuninterrupted/",
+        "socialblade_url": "",
+        "website_url": "",
+        "weekly_views": 0,
+        "discovery_sources": [
+          {
+            "label": "Amrita- Baby Sleep and Solids Consultant (@momunin",
+            "url": "https://www.instagram.com/momuninterrupted/?hl=en",
+            "via": "Google search"
+          }
+        ],
+        "data_known": false,
+        "discovery_score": 0
+      },
+      {
+        "handle": "mind_body_sleep",
+        "name": "@mind_body_sleep",
+        "market": "local",
+        "followers": 0,
+        "growth_30d": 0,
+        "grade": "\u2014",
+        "instagram_url": "https://www.instagram.com/mind_body_sleep/",
+        "socialblade_url": "",
+        "website_url": "",
+        "weekly_views": 0,
+        "discovery_sources": [
+          {
+            "label": "Caroline Tapia | Baby + Toddler Sleep Consultant (",
+            "url": "https://www.instagram.com/mind_body_sleep/?hl=en",
+            "via": "Google search"
+          }
+        ],
+        "data_known": false,
+        "discovery_score": 0
+      },
+      {
+        "handle": "sgsupernanny",
+        "name": "@sgsupernanny",
+        "market": "local",
+        "followers": 0,
+        "growth_30d": 0,
+        "grade": "\u2014",
+        "instagram_url": "https://www.instagram.com/sgsupernanny/",
+        "socialblade_url": "",
+        "website_url": "",
+        "weekly_views": 0,
+        "discovery_sources": [
+          {
+            "label": "Sleep Expert & Biz Mentor (@sgsupernanny) - Zoe Ch",
+            "url": "https://www.instagram.com/sgsupernanny/?hl=en",
+            "via": "Google search"
+          }
+        ],
+        "data_known": false,
+        "discovery_score": 0
+      }
+    ],
+    "discovered_at": "2026-12-07T03:16:29.081560",
+    "total_checked": 20,
+    "benchmarks_last_updated": "2026-06-29"
+  },
+  "your_metrics": {
+    "views_this_week": 0,
+    "clicks": 0,
+    "saves_shares": 0,
+    "booking_enquiries": 0,
+    "platform_split": {
+      "instagram": 62,
+      "google_seo": 20,
+      "pinterest": 9,
+      "facebook": 6,
+      "other": 3
+    }
+  }
+}
